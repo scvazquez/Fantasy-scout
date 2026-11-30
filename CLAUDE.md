@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-11-29 12:46 PM UTC (auto sync)
+Last synced: 2026-11-30 12:47 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -336,7 +336,6 @@ Last synced: 2026-11-29 12:46 PM UTC (auto sync)
 6813
 6815
 6819
-6865
 6901
 6904
 6911
@@ -368,6 +367,7 @@ Last synced: 2026-11-29 12:46 PM UTC (auto sync)
 7672
 7839
 7841
+7921
 8110
 8111
 8112
@@ -658,7 +658,6 @@ PIT
 SEA
 SF
 TB
-WAS
 ```
 
 ## My Roster — Scvazquez (Roster 9)
@@ -773,11 +772,11 @@ WAS
 - Luther Burden III (WR, CHI)
 - T.J. Hockenson (TE, MIN)
 - Rhamondre Stevenson (RB, NE)
-- Mike Evans (WR, SF)
+- Travis Etienne Jr. (RB, NO)
 - Tetairoa McMillan (WR, CAR)
 - Cam Little (K, JAX)
 - New England Patriots (DEF, NE)
-- Blake Cashman (LB, MIN)
+- Christian Elliss (LB, NE)
 - Carson Schwesinger (LB, CLE)
 - Travis Hunter (DB, JAX)
 - Amani Hooker (DB, BUF)
@@ -789,7 +788,8 @@ WAS
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DEF (4): Houston Texans, New England Patriots, New York Giants, Washington Commanders
+- DEF (3): Houston Texans, New England Patriots, New York Giants
+- LB (3): Blake Cashman, Carson Schwesinger, Christian Elliss
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
@@ -797,6 +797,7 @@ WAS
 
 **Bench depth:**
 - Baker Mayfield (QB, TB)
+- Blake Cashman (LB, MIN)
 - Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -807,15 +808,14 @@ WAS
 - Jeremiyah Love (RB, ARI)
 - Kenneth Walker III (RB, KC)
 - Kyle Williams (WR, NE)
+- Mike Evans (WR, SF)
 - New York Giants (DEF, NYG)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
 - Romeo Doubs (WR, NE)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
-- Travis Etienne Jr. (RB, NO)
 - Tyler Allgeier (RB, ARI)
-- Washington Commanders (DEF, WAS)
 - Zach Charbonnet (RB, SEA)
 
 ### WOODYWOOD1978 (Roster 3)
@@ -826,7 +826,6 @@ WAS
 - James Cook III (RB, BUF)
 - Matthew Golden (WR, GB)
 - Carnell Tate (WR, TEN)
-- Brock Bowers (TE, LV)
 - Rome Odunze (WR, CHI)
 - Travis Kelce (TE, KC)
 - Antonio Williams (WR, WAS)
@@ -851,6 +850,7 @@ WAS
 **Bench depth:**
 - Bhayshul Tuten (RB, JAX)
 - Brian Thomas Jr. (WR, JAX)
+- Brock Bowers (TE, LV)
 - Camden Brown (WR, DAL)
 - Dare Ogunbowale (RB, FA)
 - Darius Cooper (WR, PHI)
@@ -879,7 +879,7 @@ WAS
 - KC Concepcion Jr. (WR, CLE)
 - Kenyon Sadiq (TE, NYJ)
 - Germie Bernard (WR, PIT)
-- Omar Cooper Jr. (WR, NYJ)
+- Tre Tucker (WR, LV)
 - Jack Bech (WR, LV)
 - Chris Boswell (K, PIT)
 - Dallas Cowboys (DEF, DAL)
@@ -915,11 +915,11 @@ WAS
 - Keon Coleman (WR, BUF)
 - Malachi Fields (WR, NYG)
 - Malik Willis (QB, MIA)
+- Omar Cooper Jr. (WR, NYJ)
 - Oronde Gadsden (TE, LAC)
 - RJ Harvey (RB, DEN)
 - Rashod Bateman (WR, BAL)
 - Reggie Virgil (WR, ARI)
-- Tre Tucker (WR, LV)
 - Tyler Higbee (TE, LAR)
 
 ### Larz1111 (Roster 5)
@@ -985,7 +985,7 @@ WAS
 - Josh Allen (QB, BUF)
 - Jacory Croskey-Merritt (RB, WAS)
 - Bijan Robinson (RB, ATL)
-- Tee Higgins (WR, CIN)
+- Chris Godwin Jr. (WR, TB)
 - Stefon Diggs (WR, WAS)
 - Trey McBride (TE, ARI)
 - Jaylen Waddle (WR, DEN)
@@ -1007,13 +1007,11 @@ WAS
 - LB (3): Ernest Jones IV, Foyesade Oluokun, Nick Bolton
 - QB (3): Jalen Hurts, Josh Allen, Stetson Bennett IV
 - RB (7): Bijan Robinson, Jacory Croskey-Merritt, Josh Jacobs, Roschon Johnson, Sione Vaki, Ty Johnson, Tyler Goodson
-- TE (4): Colby Parkinson, Greg Dulcich, Juwan Johnson, Trey McBride
+- TE (3): Greg Dulcich, Juwan Johnson, Trey McBride
 - WR (11): Chris Godwin Jr., DK Metcalf, Dont'e Thornton Jr., Jaylen Waddle, Josh Downs, Kalif Raymond, Laquon Treadwell, Michael Pittman Jr., Stefon Diggs, Tee Higgins, Tez Johnson
 
 **Bench depth:**
 - Chase McLaughlin (K, TB)
-- Chris Godwin Jr. (WR, TB)
-- Colby Parkinson (TE, LAR)
 - Dont'e Thornton Jr. (WR, LV)
 - Greg Dulcich (TE, MIA)
 - Jalen Hurts (QB, PHI)
@@ -1026,6 +1024,7 @@ WAS
 - Roschon Johnson (RB, CHI)
 - Sione Vaki (RB, DET)
 - Stetson Bennett IV (QB, LAR)
+- Tee Higgins (WR, CIN)
 - Tez Johnson (WR, TB)
 - Ty Johnson (RB, BUF)
 - Tyler Goodson (RB, DAL)
@@ -1094,7 +1093,7 @@ WAS
 - Chris Olave (WR, NO)
 - Garrett Wilson (WR, NYJ)
 - Sam LaPorta (TE, DET)
-- Brenton Strange (TE, JAX)
+- Harold Fannin Jr. (TE, CLE)
 - Quinshon Judkins (RB, CLE)
 - Tony Pollard (RB, TEN)
 - Matt Gay (K, LV)
@@ -1122,11 +1121,11 @@ WAS
 - Aaron Jones Sr. (RB, MIN)
 - Aaron Rodgers (QB, FA)
 - Bo Nix (QB, DEN)
+- Brenton Strange (TE, JAX)
 - C.J. Stroud (QB, HOU)
 - Daniel Jones (QB, FA)
 - Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
-- Harold Fannin Jr. (TE, CLE)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
 - Jerry Jeudy (WR, CLE)
