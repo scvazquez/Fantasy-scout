@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-11-30 12:47 PM UTC (auto sync)
+Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -1107,7 +1107,7 @@ TB
 - Aaron Rodgers (FA)
 - Bo Nix (DEN)
 - C.J. Stroud (HOU)
-- Daniel Jones (FA)
+- Daniel Jones (ATL)
 - Kirk Cousins (MIN)
 - Patrick Mahomes (KC)
 
@@ -1123,7 +1123,7 @@ TB
 - Bo Nix (QB, DEN)
 - Brenton Strange (TE, JAX)
 - C.J. Stroud (QB, HOU)
-- Daniel Jones (QB, FA)
+- Daniel Jones (QB, ATL)
 - Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
 - Isiah Pacheco (RB, DET)
@@ -1140,8 +1140,8 @@ TB
 ### Jdunn502 (Roster 10)
 
 **Starters:**
-- Deshaun Watson (QB, CLE)
-- Ashton Jeanty (RB, LV)
+- Cam Ward (QB, TEN)
+- Chris Rodriguez Jr. (RB, JAX)
 - Cam Skattebo (RB, NYG)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
@@ -1154,7 +1154,7 @@ TB
 - Josiah Trotter (LB, TB)
 - Jacob Rodriguez (LB, MIA)
 - Jacob Parrish (DB, TB)
-- Dane Belton (DB, NYJ)
+- Kamari Lassiter (DB, HOU)
 
 **QB Room (8 QBs):**
 - Bryce Young (CAR)
@@ -1175,17 +1175,17 @@ TB
 - WR (7): Caleb Douglas, Chris Bell, Christian Watson, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
+- Ashton Jeanty (RB, LV)
 - Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
 - Cade Klubnik (QB, NYJ)
-- Cam Ward (QB, TEN)
 - Chris Bell (WR, MIA)
-- Chris Rodriguez Jr. (RB, JAX)
 - Cole Payton (QB, PHI)
 - Colston Loveland (TE, CHI)
+- Dane Belton (DB, NYJ)
+- Deshaun Watson (QB, CLE)
 - Geno Smith (QB, NYJ)
 - Jalen McMillan (WR, TB)
-- Kamari Lassiter (DB, HOU)
 - Kyler Murray (QB, MIN)
 - MarShawn Lloyd (RB, GB)
 - Mason Rudolph (QB, PIT)
