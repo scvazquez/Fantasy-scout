@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-01 12:46 PM UTC (auto sync)
+Last synced: 2026-12-02 12:47 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -268,7 +268,6 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 3294
 3451
 3634
-4017
 4033
 4034
 4035
@@ -291,13 +290,11 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 4960
 4963
 4971
-4972
 4983
 4984
 4993
 5001
 5012
-5017
 5022
 5041
 5045
@@ -311,7 +308,6 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 5870
 5872
 5892
-5908
 5927
 5947
 5967
@@ -336,6 +332,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 6813
 6815
 6819
+6865
 6901
 6904
 6911
@@ -367,7 +364,6 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 7672
 7839
 7841
-7921
 8110
 8111
 8112
@@ -452,6 +448,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 10859
 10880
 10892
+10905
 10927
 10949
 11034
@@ -577,6 +574,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 13278
 13279
 13281
+13282
 13285
 13286
 13287
@@ -597,6 +595,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 13317
 13319
 13320
+13322
 13324
 13329
 13330
@@ -610,6 +609,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 13349
 13353
 13363
+13365
 13371
 13375
 13376
@@ -635,6 +635,7 @@ Last synced: 2026-12-01 12:46 PM UTC (auto sync)
 13602
 13726
 13833
+13968
 BAL
 BUF
 CHI
@@ -651,7 +652,7 @@ LAR
 LV
 MIN
 NE
-NYG
+NO
 NYJ
 PHI
 PIT
@@ -766,20 +767,20 @@ TB
 
 **Starters:**
 - Trevor Lawrence (QB, JAX)
-- Emmett Johnson (RB, KC)
+- Kenneth Walker III (RB, KC)
 - Blake Corum (RB, LAR)
 - Justin Jefferson (WR, MIN)
 - Luther Burden III (WR, CHI)
 - T.J. Hockenson (TE, MIN)
 - Rhamondre Stevenson (RB, NE)
-- Travis Etienne Jr. (RB, NO)
+- Mike Evans (WR, SF)
 - Tetairoa McMillan (WR, CAR)
 - Cam Little (K, JAX)
-- New England Patriots (DEF, NE)
-- Christian Elliss (LB, NE)
+- Houston Texans (DEF, HOU)
+- Blake Cashman (LB, MIN)
 - Carson Schwesinger (LB, CLE)
 - Travis Hunter (DB, JAX)
-- Amani Hooker (DB, BUF)
+- Brian Branch (DB, DET)
 
 **QB Room (4 QBs):**
 - Baker Mayfield (TB)
@@ -788,33 +789,32 @@ TB
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DEF (3): Houston Texans, New England Patriots, New York Giants
-- LB (3): Blake Cashman, Carson Schwesinger, Christian Elliss
+- DEF (3): Houston Texans, New England Patriots, New Orleans Saints
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
-- TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
+- TE (5): Colby Parkinson, Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (8): Denzel Boston, Justin Jefferson, Kyle Williams, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
 - Baker Mayfield (QB, TB)
-- Blake Cashman (LB, MIN)
+- Colby Parkinson (TE, LAR)
 - Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
 - Drake Maye (QB, NE)
 - Eli Raridon (TE, NE)
 - Eli Stowers (TE, PHI)
-- Houston Texans (DEF, HOU)
+- Emmett Johnson (RB, KC)
 - Jeremiyah Love (RB, ARI)
-- Kenneth Walker III (RB, KC)
 - Kyle Williams (WR, NE)
-- Mike Evans (WR, SF)
-- New York Giants (DEF, NYG)
+- New England Patriots (DEF, NE)
+- New Orleans Saints (DEF, NO)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
 - Romeo Doubs (WR, NE)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
+- Travis Etienne Jr. (RB, NO)
 - Tyler Allgeier (RB, ARI)
 - Zach Charbonnet (RB, SEA)
 
@@ -822,12 +822,13 @@ TB
 
 **Starters:**
 - Jared Goff (QB, DET)
-- Woody Marks (RB, HOU)
 - James Cook III (RB, BUF)
+- Bhayshul Tuten (RB, JAX)
 - Matthew Golden (WR, GB)
 - Carnell Tate (WR, TEN)
-- Rome Odunze (WR, CHI)
 - Travis Kelce (TE, KC)
+- Rome Odunze (WR, CHI)
+- Jadarian Price (RB, SEA)
 - Antonio Williams (WR, WAS)
 - Dominic Zvada (K, NYG)
 - Las Vegas Raiders (DEF, LV)
@@ -848,7 +849,6 @@ TB
 - WR (15): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Isaiah Williams, Ja'Kobi Lane, Kayshon Boutte, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
-- Bhayshul Tuten (RB, JAX)
 - Brian Thomas Jr. (WR, JAX)
 - Brock Bowers (TE, LV)
 - Camden Brown (WR, DAL)
@@ -859,7 +859,6 @@ TB
 - Evan Engram (TE, DEN)
 - Isaiah Williams (WR, NYJ)
 - Ja'Kobi Lane (WR, BAL)
-- Jadarian Price (RB, SEA)
 - Jaxson Dart (QB, NYG)
 - Kayshon Boutte (WR, HOU)
 - Kyle Monangai (RB, CHI)
@@ -868,11 +867,12 @@ TB
 - Ricky Pearsall (WR, SF)
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
+- Woody Marks (RB, HOU)
 
 ### Bombas (Roster 4)
 
 **Starters:**
-- Fernando Mendoza (QB, LV)
+- Carson Beck (QB, ARI)
 - Kaleb Johnson (RB, GB)
 - Braelon Allen (RB, NYJ)
 - Adonai Mitchell (WR, NYJ)
@@ -901,11 +901,11 @@ TB
 
 **Bench depth:**
 - Brandon Aiyuk (WR, WAS)
-- Carson Beck (QB, ARI)
 - Cleveland Browns (DEF, CLE)
 - Darnell Washington (TE, PIT)
 - Demond Claiborne (RB, MIN)
 - Dontayvion Wicks (WR, PHI)
+- Fernando Mendoza (QB, LV)
 - J.K. Dobbins (RB, DEN)
 - Jayden Higgins (WR, HOU)
 - Jordan Watkins (WR, SF)
@@ -933,7 +933,7 @@ TB
 - Chig Okonkwo (TE, WAS)
 - Jonah Coleman (RB, DEN)
 - Jaxon Smith-Njigba (WR, SEA)
-- Derrick Henry (RB, BAL)
+- Omarion Hampton (RB, LAC)
 - Jake Bates (K, DET)
 - Kansas City Chiefs (DEF, KC)
 - Drue Tranquill (LB, KC)
@@ -962,6 +962,7 @@ TB
 - Brian Robinson Jr. (RB, ATL)
 - Cade Otton (TE, TB)
 - Dalton Schultz (TE, HOU)
+- Derrick Henry (RB, BAL)
 - Elijah Sarratt (WR, BAL)
 - Jacksonville Jaguars (DEF, JAX)
 - Jacoby Brissett (QB, BAL)
@@ -973,7 +974,6 @@ TB
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
-- Omarion Hampton (RB, LAC)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
@@ -1037,12 +1037,12 @@ TB
 - Jaylen Warren (RB, PIT)
 - George Pickens (WR, DAL)
 - Amon-Ra St. Brown (WR, DET)
-- Tyler Warren (TE, IND)
-- Malik Washington (WR, MIA)
+- Gunnar Helm (TE, TEN)
+- Konata Mumpfield (WR, LAR)
 - CeeDee Lamb (WR, DAL)
 - Drake London (WR, ATL)
 - Ka'imi Fairbairn (K, HOU)
-- Cincinnati Bengals (DEF, CIN)
+- Denver Broncos (DEF, DEN)
 - David Bailey (LB, NYJ)
 - Payton Wilson (LB, PIT)
 - Evan Williams (DB, GB)
@@ -1055,34 +1055,35 @@ TB
 - Tyler Shough (NO)
 
 **Positional Surplus (3+ players at same position):**
-- DB (3): Evan Williams, Jessie Bates III, Quentin Lake
 - DEF (4): Cincinnati Bengals, Denver Broncos, Green Bay Packers, Pittsburgh Steelers
+- LB (3): Anthony Hill Jr., David Bailey, Payton Wilson
 - QB (4): Caleb Williams, Drew Allar, Sam Darnold, Tyler Shough
 - RB (6): Chase Brown, De'Von Achane, Jaylen Warren, Jaylen Wright, Jordan Mason, Kenny Gainwell
-- TE (5): Gunnar Helm, Mason Taylor, Matt Hibner, Max Klare, Tyler Warren
+- TE (6): Gunnar Helm, Mason Taylor, Matt Hibner, Max Klare, Sam Roush, Tyler Warren
 - WR (10): Amon-Ra St. Brown, Bryce Lance, CeeDee Lamb, Drake London, George Pickens, Keenan Allen, Khalil Shakir, Konata Mumpfield, Malik Washington, Rashid Shaheed
 
 **Bench depth:**
+- Anthony Hill Jr. (LB, TEN)
 - Bryce Lance (WR, NO)
+- Cincinnati Bengals (DEF, CIN)
 - De'Von Achane (RB, MIA)
-- Denver Broncos (DEF, DEN)
 - Drew Allar (QB, PIT)
 - Green Bay Packers (DEF, GB)
-- Gunnar Helm (TE, TEN)
 - Jaylen Wright (RB, MIA)
-- Jessie Bates III (DB, JAX)
 - Jordan Mason (RB, MIN)
 - Keenan Allen (WR, SF)
 - Kenny Gainwell (RB, TB)
 - Khalil Shakir (WR, BUF)
-- Konata Mumpfield (WR, LAR)
+- Malik Washington (WR, MIA)
 - Mason Taylor (TE, NYJ)
 - Matt Hibner (TE, BAL)
 - Max Klare (TE, LAR)
 - Pittsburgh Steelers (DEF, PIT)
 - Rashid Shaheed (WR, SEA)
 - Sam Darnold (QB, SEA)
+- Sam Roush (TE, CHI)
 - Tyler Shough (QB, NO)
+- Tyler Warren (TE, IND)
 
 ### DRoj (Roster 8)
 
@@ -1149,29 +1150,28 @@ TB
 - Christian Watson (WR, GB)
 - Caleb Douglas (WR, MIA)
 - Jordyn Tyson (WR, NO)
-- Jason Sanders (K, NYJ)
+- Drew Stevens (K, WAS)
 - Tampa Bay Buccaneers (DEF, TB)
 - Josiah Trotter (LB, TB)
 - Jacob Rodriguez (LB, MIA)
 - Jacob Parrish (DB, TB)
 - Kamari Lassiter (DB, HOU)
 
-**QB Room (8 QBs):**
+**QB Room (6 QBs):**
 - Bryce Young (CAR)
 - Cade Klubnik (NYJ)
 - Cam Ward (TEN)
 - Cole Payton (PHI)
-- Deshaun Watson (CLE)
 - Geno Smith (NYJ)
 - Kyler Murray (MIN)
-- Mason Rudolph (PIT)
 
 **Positional Surplus (3+ players at same position):**
 - DB (3): Dane Belton, Jacob Parrish, Kamari Lassiter
+- K (3): Drew Stevens, Jason Sanders, Spencer Shrader
 - LB (3): Jacob Rodriguez, Josiah Trotter, T.J. Watt
-- QB (8): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Deshaun Watson, Geno Smith, Kyler Murray, Mason Rudolph
+- QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., MarShawn Lloyd, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
-- TE (3): Colston Loveland, Oscar Delp, Tucker Kraft
+- TE (4): Colston Loveland, Jack Endries, Oscar Delp, Tucker Kraft
 - WR (7): Caleb Douglas, Chris Bell, Christian Watson, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
@@ -1183,12 +1183,12 @@ TB
 - Cole Payton (QB, PHI)
 - Colston Loveland (TE, CHI)
 - Dane Belton (DB, NYJ)
-- Deshaun Watson (QB, CLE)
 - Geno Smith (QB, NYJ)
+- Jack Endries (TE, CIN)
 - Jalen McMillan (WR, TB)
+- Jason Sanders (K, NYJ)
 - Kyler Murray (QB, MIN)
 - MarShawn Lloyd (RB, GB)
-- Mason Rudolph (QB, PIT)
 - Oscar Delp (TE, NO)
 - Ray Davis (RB, BUF)
 - San Francisco 49ers (DEF, SF)
@@ -1290,7 +1290,7 @@ TB
 - De'Zhaun Stribling (WR, SF)
 - Eli Heidenreich (RB, PIT)
 - Isaiah Davis (RB, NYJ)
-- Jauan Jennings (WR, MIN)
+- Jauan Jennings (WR, FA)
 - Joe Milton (QB, PHI)
 - Kimani Vidal (RB, LAC)
 - Mac Jones (QB, SF)
