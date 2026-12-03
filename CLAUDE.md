@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-02 12:47 PM UTC (auto sync)
+Last synced: 2026-12-03 12:47 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -669,35 +669,36 @@ TB
 |------|--------|-----|------|-----|
 | QB | Jayden Daniels | QB | WAS | 25 |
 | RB | Saquon Barkley | RB | PHI | 29 |
-| RB | Rico Dowdle | RB | PIT | 28 |
+| RB | Alvin Kamara | RB | NO | 31 |
 | WR | Ladd McConkey | WR | LAC | 25 |
 | WR | Tre' Harris | WR | LAC | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
 | FLEX | David Montgomery | RB | HOU | 29 |
-| FLEX | Mark Andrews | TE | BAL | 31 |
-| FLEX | Darren Waller | TE | CAR | 34 |
+| FLEX | Rico Dowdle | RB | PIT | 28 |
+| FLEX | Marvin Harrison Jr. | WR | HOU | 24 |
 | K | Will Reichard | K | MIN | 25 |
 | DEF | Detroit Lions | DEF | DET | ? |
-| LB | Quay Walker | LB | LV | 26 |
 | LB | Will Anderson Jr. | DL | HOU | 25 |
+| LB | (empty) | - | - | - |
 | DB | Xavier McKinney | DB | GB | 28 |
-| DB | Kyle Hamilton | DB | BAL | 25 |
+| DB | Derwin James Jr. | DB | LAC | 30 |
 
 ### Bench
 
-- Alvin Kamara (RB, NO, Age 31, 9 yr exp)
 - Christian Izien (DB, DET, Age 26, 3 yr exp)
-- Derwin James Jr. (DB, LAC, Age 30, 8 yr exp)
+- Darren Waller (TE, CAR, Age 34, 11 yr exp)
 - Edgerrin Cooper (LB, GB, Age 25, 2 yr exp)
 - Elijah Arroyo (TE, SEA, Age 23, 1 yr exp)
 - Jaylin Noel (WR, HOU, Age 24, 1 yr exp)
 - Jordan Addison (WR, MIN, Age 24, 3 yr exp)
 - Kendrick Bourne (WR, ARI, Age 31, 9 yr exp)
+- Kyle Hamilton (DB, BAL, Age 25, 4 yr exp)
 - Kyle McCord (QB, MIA, Age 24, 1 yr exp)
 - LeQuint Allen Jr. (RB, JAX, Age 22, 1 yr exp)
 - Malik Davis (RB, DAL, Age 28, 4 yr exp)
-- Marvin Harrison Jr. (WR, HOU, Age 24, 2 yr exp)
+- Mark Andrews (TE, BAL, Age 31, 8 yr exp)
 - Matthew Stafford (QB, LAR, Age 38, 17 yr exp)
+- Quay Walker (LB, LV, Age 26, 4 yr exp)
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
 - Tyler Bass (K, BUF, Age 29, 6 yr exp)
@@ -750,7 +751,7 @@ TB
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
-- Jaydon Blue (RB, PHI)
+- Jaydon Blue (RB, FA)
 - Jordan Love (QB, GB)
 - Los Angeles Rams (DEF, LAR)
 - Malik Benson (WR, LV)
@@ -852,7 +853,7 @@ TB
 - Brian Thomas Jr. (WR, JAX)
 - Brock Bowers (TE, LV)
 - Camden Brown (WR, DAL)
-- Dare Ogunbowale (RB, FA)
+- Dare Ogunbowale (RB, HOU)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
@@ -874,12 +875,12 @@ TB
 **Starters:**
 - Carson Beck (QB, ARI)
 - Kaleb Johnson (RB, GB)
-- Braelon Allen (RB, NYJ)
-- Adonai Mitchell (WR, NYJ)
+- RJ Harvey (RB, DEN)
+- Keon Coleman (WR, BUF)
 - KC Concepcion Jr. (WR, CLE)
-- Kenyon Sadiq (TE, NYJ)
+- Tyler Higbee (TE, LAR)
 - Germie Bernard (WR, PIT)
-- Tre Tucker (WR, LV)
+- Josh Cameron (WR, JAX)
 - Jack Bech (WR, LV)
 - Chris Boswell (K, PIT)
 - Dallas Cowboys (DEF, DAL)
@@ -900,6 +901,8 @@ TB
 - WR (15): Adonai Mitchell, Brandon Aiyuk, Dontayvion Wicks, Germie Bernard, Jack Bech, Jayden Higgins, Jordan Watkins, Josh Cameron, KC Concepcion Jr., Keon Coleman, Malachi Fields, Omar Cooper Jr., Rashod Bateman, Reggie Virgil, Tre Tucker
 
 **Bench depth:**
+- Adonai Mitchell (WR, NYJ)
+- Braelon Allen (RB, NYJ)
 - Brandon Aiyuk (WR, WAS)
 - Cleveland Browns (DEF, CLE)
 - Darnell Washington (TE, PIT)
@@ -909,18 +912,16 @@ TB
 - J.K. Dobbins (RB, DEN)
 - Jayden Higgins (WR, HOU)
 - Jordan Watkins (WR, SF)
-- Josh Cameron (WR, JAX)
 - Kaytron Allen (RB, MIA)
 - Kendre Miller (RB, DAL)
-- Keon Coleman (WR, BUF)
+- Kenyon Sadiq (TE, NYJ)
 - Malachi Fields (WR, NYG)
 - Malik Willis (QB, MIA)
 - Omar Cooper Jr. (WR, NYJ)
 - Oronde Gadsden (TE, LAC)
-- RJ Harvey (RB, DEN)
 - Rashod Bateman (WR, BAL)
 - Reggie Virgil (WR, ARI)
-- Tyler Higbee (TE, LAR)
+- Tre Tucker (WR, LV)
 
 ### Larz1111 (Roster 5)
 
@@ -1043,7 +1044,7 @@ TB
 - Drake London (WR, ATL)
 - Ka'imi Fairbairn (K, HOU)
 - Denver Broncos (DEF, DEN)
-- David Bailey (LB, NYJ)
+- Anthony Hill Jr. (LB, TEN)
 - Payton Wilson (LB, PIT)
 - Evan Williams (DB, GB)
 - Quentin Lake (DB, LAR)
@@ -1063,9 +1064,9 @@ TB
 - WR (10): Amon-Ra St. Brown, Bryce Lance, CeeDee Lamb, Drake London, George Pickens, Keenan Allen, Khalil Shakir, Konata Mumpfield, Malik Washington, Rashid Shaheed
 
 **Bench depth:**
-- Anthony Hill Jr. (LB, TEN)
 - Bryce Lance (WR, NO)
 - Cincinnati Bengals (DEF, CIN)
+- David Bailey (LB, NYJ)
 - De'Von Achane (RB, MIA)
 - Drew Allar (QB, PIT)
 - Green Bay Packers (DEF, GB)
@@ -1089,14 +1090,14 @@ TB
 
 **Starters:**
 - Patrick Mahomes (QB, KC)
-- Breece Hall (RB, NYJ)
+- Tony Pollard (RB, TEN)
 - Kyren Williams (RB, LAR)
 - Chris Olave (WR, NO)
-- Garrett Wilson (WR, NYJ)
+- Deebo Samuel Sr. (WR, SF)
 - Sam LaPorta (TE, DET)
 - Harold Fannin Jr. (TE, CLE)
 - Quinshon Judkins (RB, CLE)
-- Tony Pollard (RB, TEN)
+- Brenton Strange (TE, JAX)
 - Matt Gay (K, LV)
 - Chicago Bears (DEF, CHI)
 - Jamien Sherwood (LB, NYJ)
@@ -1122,11 +1123,11 @@ TB
 - Aaron Jones Sr. (RB, MIN)
 - Aaron Rodgers (QB, FA)
 - Bo Nix (QB, DEN)
-- Brenton Strange (TE, JAX)
+- Breece Hall (RB, NYJ)
 - C.J. Stroud (QB, HOU)
 - Daniel Jones (QB, ATL)
-- Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
+- Garrett Wilson (WR, NYJ)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
 - Jerry Jeudy (WR, CLE)
