@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-03 12:47 PM UTC (auto sync)
+Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -396,7 +396,6 @@ Last synced: 2026-12-03 12:47 PM UTC (auto sync)
 8210
 8228
 8266
-8267
 8311
 8323
 8329
@@ -405,6 +404,7 @@ Last synced: 2026-12-03 12:47 PM UTC (auto sync)
 8392
 8395
 8408
+8659
 8676
 8698
 8800
@@ -460,6 +460,7 @@ Last synced: 2026-12-03 12:47 PM UTC (auto sync)
 11557
 11559
 11560
+11562
 11563
 11564
 11565
@@ -641,7 +642,6 @@ BUF
 CHI
 CIN
 CLE
-DAL
 DEN
 DET
 GB
@@ -649,7 +649,6 @@ HOU
 JAX
 KC
 LAR
-LV
 MIN
 NE
 NO
@@ -659,6 +658,7 @@ PIT
 SEA
 SF
 TB
+WAS
 ```
 
 ## My Roster — Scvazquez (Roster 9)
@@ -722,10 +722,9 @@ TB
 - George Kittle (TE, SF)
 - Ted Hurst III (WR, TB)
 - Bucky Irving (RB, TB)
-- Tutu Atwell (WR, LAR)
+- AJ Barner (TE, SEA)
 - Cairo Santos (K, CHI)
-- New York Jets (DEF, NYJ)
-- Nakobe Dean (LB, LV)
+- Los Angeles Rams (DEF, LAR)
 - Devin Lloyd (LB, CAR)
 - Calen Bullock (DB, HOU)
 - Dillon Thieneman (DB, CHI)
@@ -742,7 +741,6 @@ TB
 - WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Tutu Atwell, Zavion Thomas
 
 **Bench depth:**
-- AJ Barner (TE, SEA)
 - Barion Brown (WR, NO)
 - Chris Brazzell II (WR, CAR)
 - Emari Demercado (RB, HOU)
@@ -751,17 +749,19 @@ TB
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
-- Jaydon Blue (RB, FA)
+- Jaydon Blue (RB, PHI)
 - Jordan Love (QB, GB)
-- Los Angeles Rams (DEF, LAR)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
+- Nate Landman (LB, LAR)
+- New York Jets (DEF, NYJ)
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
 - Skyler Bell (WR, BUF)
 - Tory Horton (WR, SEA)
 - TreVeyon Henderson (RB, NE)
+- Tutu Atwell (WR, LAR)
 - Zavion Thomas (WR, CHI)
 
 ### JQuinna10 (Roster 2)
@@ -830,9 +830,9 @@ TB
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Jadarian Price (RB, SEA)
-- Antonio Williams (WR, WAS)
+- Treylon Burks (WR, WAS)
 - Dominic Zvada (K, NYG)
-- Las Vegas Raiders (DEF, LV)
+- Washington Commanders (DEF, WAS)
 - Sonny Styles (LB, WAS)
 - Andrew Van Ginkel (LB, MIN)
 - Jaquan Brisker (DB, PIT)
@@ -850,6 +850,7 @@ TB
 - WR (15): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Isaiah Williams, Ja'Kobi Lane, Kayshon Boutte, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
+- Antonio Williams (WR, WAS)
 - Brian Thomas Jr. (WR, JAX)
 - Brock Bowers (TE, LV)
 - Camden Brown (WR, DAL)
@@ -866,14 +867,13 @@ TB
 - Michael Penix Jr. (QB, ATL)
 - Quentin Johnston (WR, LAC)
 - Ricky Pearsall (WR, SF)
-- Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
 - Woody Marks (RB, HOU)
 
 ### Bombas (Roster 4)
 
 **Starters:**
-- Carson Beck (QB, ARI)
+- Spencer Rattler (QB, NO)
 - Kaleb Johnson (RB, GB)
 - RJ Harvey (RB, DEN)
 - Keon Coleman (WR, BUF)
@@ -881,21 +881,22 @@ TB
 - Tyler Higbee (TE, LAR)
 - Germie Bernard (WR, PIT)
 - Josh Cameron (WR, JAX)
-- Jack Bech (WR, LV)
+- Darnell Washington (TE, PIT)
 - Chris Boswell (K, PIT)
-- Dallas Cowboys (DEF, DAL)
+- Cleveland Browns (DEF, CLE)
 - Alex Singleton (LB, DEN)
 - Jordyn Brooks (LB, MIA)
 - Jordan Battle (DB, CIN)
 - Nick Cross (DB, WAS)
 
-**QB Room (3 QBs):**
+**QB Room (4 QBs):**
 - Carson Beck (ARI)
 - Fernando Mendoza (LV)
 - Malik Willis (MIA)
+- Spencer Rattler (NO)
 
 **Positional Surplus (3+ players at same position):**
-- QB (3): Carson Beck, Fernando Mendoza, Malik Willis
+- QB (4): Carson Beck, Fernando Mendoza, Malik Willis, Spencer Rattler
 - RB (7): Braelon Allen, Demond Claiborne, J.K. Dobbins, Kaleb Johnson, Kaytron Allen, Kendre Miller, RJ Harvey
 - TE (4): Darnell Washington, Kenyon Sadiq, Oronde Gadsden, Tyler Higbee
 - WR (15): Adonai Mitchell, Brandon Aiyuk, Dontayvion Wicks, Germie Bernard, Jack Bech, Jayden Higgins, Jordan Watkins, Josh Cameron, KC Concepcion Jr., Keon Coleman, Malachi Fields, Omar Cooper Jr., Rashod Bateman, Reggie Virgil, Tre Tucker
@@ -904,12 +905,12 @@ TB
 - Adonai Mitchell (WR, NYJ)
 - Braelon Allen (RB, NYJ)
 - Brandon Aiyuk (WR, WAS)
-- Cleveland Browns (DEF, CLE)
-- Darnell Washington (TE, PIT)
+- Carson Beck (QB, ARI)
 - Demond Claiborne (RB, MIN)
 - Dontayvion Wicks (WR, PHI)
 - Fernando Mendoza (QB, LV)
-- J.K. Dobbins (RB, DEN)
+- J.K. Dobbins (RB, FA)
+- Jack Bech (WR, LV)
 - Jayden Higgins (WR, HOU)
 - Jordan Watkins (WR, SF)
 - Kaytron Allen (RB, MIA)
@@ -1098,12 +1099,9 @@ TB
 - Harold Fannin Jr. (TE, CLE)
 - Quinshon Judkins (RB, CLE)
 - Brenton Strange (TE, JAX)
-- Matt Gay (K, LV)
-- Chicago Bears (DEF, CHI)
 - Jamien Sherwood (LB, NYJ)
 - Barrett Carter (LB, CIN)
 - Brandon Jones (DB, DEN)
-- Jeremy Chinn (DB, LV)
 
 **QB Room (6 QBs):**
 - Aaron Rodgers (FA)
@@ -1125,13 +1123,16 @@ TB
 - Bo Nix (QB, DEN)
 - Breece Hall (RB, NYJ)
 - C.J. Stroud (QB, HOU)
+- Chicago Bears (DEF, CHI)
 - Daniel Jones (QB, ATL)
 - Elic Ayomanor (WR, TEN)
 - Garrett Wilson (WR, NYJ)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
+- Jeremy Chinn (DB, LV)
 - Jerry Jeudy (WR, CLE)
 - Kirk Cousins (QB, MIN)
+- Matt Gay (K, LV)
 - Mike Washington Jr. (RB, LV)
 - Pat Freiermuth (TE, PIT)
 - Tank Dell (WR, HOU)
