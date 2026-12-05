@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-04 12:46 PM UTC (auto sync)
+Last synced: 2026-12-05 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -314,9 +314,9 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 5995
 6039
 6083
+6130
 6141
 6183
-6217
 6650
 6770
 6783
@@ -332,7 +332,6 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 6813
 6815
 6819
-6865
 6901
 6904
 6911
@@ -362,6 +361,7 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 7640
 7648
 7672
+7812
 7839
 7841
 8110
@@ -396,6 +396,7 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 8210
 8228
 8266
+8267
 8311
 8323
 8329
@@ -404,7 +405,6 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 8392
 8395
 8408
-8659
 8676
 8698
 8800
@@ -452,6 +452,7 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 10927
 10949
 11034
+11086
 11199
 11292
 11427
@@ -469,7 +470,6 @@ Last synced: 2026-12-04 12:46 PM UTC (auto sync)
 11575
 11576
 11579
-11581
 11583
 11584
 11586
@@ -738,7 +738,7 @@ WAS
 - QB (3): Joe Burrow, Jordan Love, Shedeur Sanders
 - RB (7): Bucky Irving, Emari Demercado, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, TreVeyon Henderson
 - TE (3): AJ Barner, George Kittle, Jake Tonges
-- WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Tutu Atwell, Zavion Thomas
+- WR (17): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Simi Fehoko, Skyler Bell, Ted Hurst III, Tory Horton, Tutu Atwell, Zavion Thomas
 
 **Bench depth:**
 - Barion Brown (WR, NO)
@@ -753,11 +753,11 @@ WAS
 - Jordan Love (QB, GB)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
-- Nate Landman (LB, LAR)
 - New York Jets (DEF, NYJ)
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
+- Simi Fehoko (WR, ARI)
 - Skyler Bell (WR, BUF)
 - Tory Horton (WR, SEA)
 - TreVeyon Henderson (RB, NE)
@@ -774,11 +774,11 @@ WAS
 - Luther Burden III (WR, CHI)
 - T.J. Hockenson (TE, MIN)
 - Rhamondre Stevenson (RB, NE)
-- Mike Evans (WR, SF)
+- Zach Charbonnet (RB, SEA)
 - Tetairoa McMillan (WR, CAR)
 - Cam Little (K, JAX)
 - Houston Texans (DEF, HOU)
-- Blake Cashman (LB, MIN)
+- Ivan Pace Jr. (LB, MIN)
 - Carson Schwesinger (LB, CLE)
 - Travis Hunter (DB, JAX)
 - Brian Branch (DB, DET)
@@ -791,14 +791,14 @@ WAS
 
 **Positional Surplus (3+ players at same position):**
 - DEF (3): Houston Texans, New England Patriots, New Orleans Saints
+- LB (3): Carson Schwesinger, Ivan Pace Jr., Nakobe Dean
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
-- TE (5): Colby Parkinson, Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
+- TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (8): Denzel Boston, Justin Jefferson, Kyle Williams, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
 - Baker Mayfield (QB, TB)
-- Colby Parkinson (TE, LAR)
 - Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -808,6 +808,8 @@ WAS
 - Emmett Johnson (RB, KC)
 - Jeremiyah Love (RB, ARI)
 - Kyle Williams (WR, NE)
+- Mike Evans (WR, SF)
+- Nakobe Dean (LB, LV)
 - New England Patriots (DEF, NE)
 - New Orleans Saints (DEF, NO)
 - Nicholas Singleton (RB, TEN)
@@ -817,7 +819,6 @@ WAS
 - Tommy DeVito (QB, NE)
 - Travis Etienne Jr. (RB, NO)
 - Tyler Allgeier (RB, ARI)
-- Zach Charbonnet (RB, SEA)
 
 ### WOODYWOOD1978 (Roster 3)
 
@@ -1145,7 +1146,7 @@ WAS
 **Starters:**
 - Cam Ward (QB, TEN)
 - Chris Rodriguez Jr. (RB, JAX)
-- Cam Skattebo (RB, NYG)
+- Devin Singletary (RB, NYG)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
 - Tucker Kraft (TE, GB)
@@ -1172,7 +1173,7 @@ WAS
 - K (3): Drew Stevens, Jason Sanders, Spencer Shrader
 - LB (3): Jacob Rodriguez, Josiah Trotter, T.J. Watt
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
-- RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., MarShawn Lloyd, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
+- RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
 - TE (4): Colston Loveland, Jack Endries, Oscar Delp, Tucker Kraft
 - WR (7): Caleb Douglas, Chris Bell, Christian Watson, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
@@ -1181,6 +1182,7 @@ WAS
 - Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
 - Cade Klubnik (QB, NYJ)
+- Cam Skattebo (RB, NYG)
 - Chris Bell (WR, MIA)
 - Cole Payton (QB, PHI)
 - Colston Loveland (TE, CHI)
@@ -1190,7 +1192,6 @@ WAS
 - Jalen McMillan (WR, TB)
 - Jason Sanders (K, NYJ)
 - Kyler Murray (QB, MIN)
-- MarShawn Lloyd (RB, GB)
 - Oscar Delp (TE, NO)
 - Ray Davis (RB, BUF)
 - San Francisco 49ers (DEF, SF)
