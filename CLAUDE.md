@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-07 12:46 PM UTC (auto sync)
+Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -908,7 +908,7 @@ WAS
 - Demond Claiborne (RB, MIN)
 - Dontayvion Wicks (WR, PHI)
 - Fernando Mendoza (QB, LV)
-- J.K. Dobbins (RB, FA)
+- J.K. Dobbins (RB, JAX)
 - Jack Bech (WR, LV)
 - Jayden Higgins (WR, HOU)
 - Jordan Watkins (WR, SF)
