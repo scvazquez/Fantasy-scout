@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-08 12:46 PM UTC (auto sync)
+Last synced: 2026-12-09 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -274,7 +274,6 @@ Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 4039
 4046
 4066
-4070
 4081
 4147
 4199
@@ -318,6 +317,7 @@ Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 6130
 6141
 6183
+6214
 6650
 6770
 6783
@@ -451,7 +451,6 @@ Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 10927
 10949
 11034
-11086
 11199
 11292
 11427
@@ -554,7 +553,6 @@ Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 12544
 12545
 12547
-12578
 12591
 12605
 12617
@@ -632,6 +630,7 @@ Last synced: 2026-12-08 12:46 PM UTC (auto sync)
 13453
 13533
 13602
+13670
 13726
 13833
 13968
@@ -648,13 +647,14 @@ HOU
 JAX
 KC
 LAR
+LV
 MIN
 NE
-NO
 NYJ
 PHI
 PIT
 SEA
+SF
 TB
 WAS
 ```
@@ -748,7 +748,7 @@ WAS
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
-- Jaydon Blue (RB, PHI)
+- Jaydon Blue (RB, FA)
 - Jordan Love (QB, GB)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
@@ -765,19 +765,19 @@ WAS
 ### JQuinna10 (Roster 2)
 
 **Starters:**
-- Trevor Lawrence (QB, JAX)
+- Baker Mayfield (QB, TB)
 - Kenneth Walker III (RB, KC)
-- Blake Corum (RB, LAR)
+- Rhamondre Stevenson (RB, NE)
 - Justin Jefferson (WR, MIN)
 - Mike Evans (WR, SF)
 - T.J. Hockenson (TE, MIN)
-- Rhamondre Stevenson (RB, NE)
+- Blake Corum (RB, LAR)
 - Zach Charbonnet (RB, SEA)
 - Tetairoa McMillan (WR, CAR)
 - Cam Little (K, JAX)
-- Houston Texans (DEF, HOU)
-- Ivan Pace Jr. (LB, MIN)
-- Carson Schwesinger (LB, CLE)
+- Las Vegas Raiders (DEF, LV)
+- Quincy Williams (LB, CLE)
+- Nakobe Dean (LB, LV)
 - Travis Hunter (DB, JAX)
 - Marcus Jones (DB, NE)
 
@@ -788,15 +788,13 @@ WAS
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DEF (3): Houston Texans, New England Patriots, New Orleans Saints
-- LB (3): Carson Schwesinger, Ivan Pace Jr., Nakobe Dean
+- DEF (4): Houston Texans, Las Vegas Raiders, New England Patriots, San Francisco 49ers
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (8): Denzel Boston, Justin Jefferson, Kyle Williams, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
-- Baker Mayfield (QB, TB)
 - Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -804,18 +802,19 @@ WAS
 - Eli Raridon (TE, NE)
 - Eli Stowers (TE, PHI)
 - Emmett Johnson (RB, KC)
+- Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
 - Kyle Williams (WR, NE)
 - Luther Burden III (WR, CHI)
-- Nakobe Dean (LB, LV)
 - New England Patriots (DEF, NE)
-- New Orleans Saints (DEF, NO)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
 - Romeo Doubs (WR, NE)
+- San Francisco 49ers (DEF, SF)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
 - Travis Etienne Jr. (RB, NO)
+- Trevor Lawrence (QB, JAX)
 - Tyler Allgeier (RB, ARI)
 
 ### WOODYWOOD1978 (Roster 3)
@@ -872,15 +871,15 @@ WAS
 ### Bombas (Roster 4)
 
 **Starters:**
-- Spencer Rattler (QB, NO)
-- Kaleb Johnson (RB, GB)
+- Fernando Mendoza (QB, LV)
+- Braelon Allen (RB, NYJ)
 - RJ Harvey (RB, DEN)
 - Malachi Fields (WR, NYG)
 - KC Concepcion Jr. (WR, CLE)
 - Tyler Higbee (TE, LAR)
 - Germie Bernard (WR, PIT)
-- Josh Cameron (WR, JAX)
-- Darnell Washington (TE, PIT)
+- Omar Cooper Jr. (WR, NYJ)
+- Tre Tucker (WR, LV)
 - Chris Boswell (K, PIT)
 - Cleveland Browns (DEF, CLE)
 - Alex Singleton (LB, DEN)
@@ -902,41 +901,41 @@ WAS
 
 **Bench depth:**
 - Adonai Mitchell (WR, NYJ)
-- Braelon Allen (RB, NYJ)
 - Brandon Aiyuk (WR, WAS)
 - Carson Beck (QB, ARI)
+- Darnell Washington (TE, PIT)
 - Demond Claiborne (RB, MIN)
 - Dontayvion Wicks (WR, PHI)
-- Fernando Mendoza (QB, LV)
 - J.K. Dobbins (RB, JAX)
 - Jack Bech (WR, LV)
 - Jayden Higgins (WR, HOU)
 - Jordan Watkins (WR, SF)
+- Josh Cameron (WR, JAX)
+- Kaleb Johnson (RB, GB)
 - Kaytron Allen (RB, MIA)
 - Kendre Miller (RB, DAL)
 - Kenyon Sadiq (TE, NYJ)
 - Keon Coleman (WR, BUF)
 - Malik Willis (QB, MIA)
-- Omar Cooper Jr. (WR, NYJ)
 - Oronde Gadsden (TE, LAC)
 - Rashod Bateman (WR, BAL)
 - Reggie Virgil (WR, ARI)
-- Tre Tucker (WR, LV)
+- Spencer Rattler (QB, NO)
 
 ### Larz1111 (Roster 5)
 
 **Starters:**
-- Dak Prescott (QB, DAL)
+- Anthony Richardson Sr. (QB, IND)
 - Chuba Hubbard (RB, CAR)
-- Javonte Williams (RB, DAL)
+- Jonah Coleman (RB, DEN)
 - Jaxon Smith-Njigba (WR, SEA)
 - Rashee Rice (WR, KC)
-- Chig Okonkwo (TE, WAS)
-- Jonah Coleman (RB, DEN)
+- Cade Otton (TE, TB)
+- Parker Washington (WR, JAX)
 - Jalen Coker (WR, CAR)
-- Omarion Hampton (RB, LAC)
+- Derrick Henry (RB, BAL)
 - Jake Bates (K, DET)
-- Kansas City Chiefs (DEF, KC)
+- Jacksonville Jaguars (DEF, JAX)
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
 - Tykee Smith (DB, TB)
@@ -959,22 +958,22 @@ WAS
 
 **Bench depth:**
 - Alec Pierce (WR, IND)
-- Anthony Richardson Sr. (QB, IND)
 - Brian Robinson Jr. (RB, ATL)
-- Cade Otton (TE, TB)
+- Chig Okonkwo (TE, WAS)
+- Dak Prescott (QB, DAL)
 - Dalton Schultz (TE, HOU)
-- Derrick Henry (RB, BAL)
 - Elijah Sarratt (WR, BAL)
-- Jacksonville Jaguars (DEF, JAX)
 - Jacoby Brissett (QB, BAL)
 - Jalon Daniels (QB, TB)
+- Javonte Williams (RB, DAL)
 - Jonathon Brooks (RB, CAR)
 - Kaelon Black (RB, SF)
+- Kansas City Chiefs (DEF, KC)
 - Keaton Mitchell (RB, LAC)
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
-- Parker Washington (WR, JAX)
+- Omarion Hampton (RB, LAC)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
@@ -986,9 +985,9 @@ WAS
 - Josh Allen (QB, BUF)
 - Jacory Croskey-Merritt (RB, WAS)
 - Bijan Robinson (RB, ATL)
-- Chris Godwin Jr. (WR, TB)
+- Tee Higgins (WR, CIN)
 - Stefon Diggs (WR, WAS)
-- Trey McBride (TE, ARI)
+- Juwan Johnson (TE, NO)
 - Jaylen Waddle (WR, DEN)
 - Josh Downs (WR, KC)
 - Josh Jacobs (RB, GB)
@@ -1013,11 +1012,11 @@ WAS
 
 **Bench depth:**
 - Chase McLaughlin (K, TB)
+- Chris Godwin Jr. (WR, TB)
 - DK Metcalf (WR, PIT)
 - Dont'e Thornton Jr. (WR, LV)
 - Greg Dulcich (TE, MIA)
 - Jalen Hurts (QB, PHI)
-- Juwan Johnson (TE, NO)
 - Kalif Raymond (WR, CHI)
 - Laquon Treadwell (WR, IND)
 - Michael Pittman Jr. (WR, PIT)
@@ -1025,8 +1024,8 @@ WAS
 - Roschon Johnson (RB, CHI)
 - Sione Vaki (RB, DET)
 - Stetson Bennett IV (QB, LAR)
-- Tee Higgins (WR, CIN)
 - Tez Johnson (WR, TB)
+- Trey McBride (TE, ARI)
 - Ty Johnson (RB, BUF)
 - Tyler Goodson (RB, DAL)
 
@@ -1093,13 +1092,13 @@ WAS
 - Tony Pollard (RB, TEN)
 - Kyren Williams (RB, LAR)
 - Chris Olave (WR, NO)
-- Tank Dell (WR, HOU)
+- Garrett Wilson (WR, NYJ)
 - Sam LaPorta (TE, DET)
-- Harold Fannin Jr. (TE, CLE)
+- Breece Hall (RB, NYJ)
 - Quinshon Judkins (RB, CLE)
 - Aaron Jones Sr. (RB, MIN)
 - Cameron Dicker (K, LAC)
-- Arizona Cardinals (DEF, ARI)
+- Chicago Bears (DEF, CHI)
 - Frankie Luvu (LB, WAS)
 - Barrett Carter (LB, CIN)
 - Brandon Jones (DB, DEN)
@@ -1119,21 +1118,21 @@ WAS
 - WR (8): Chris Olave, Deebo Samuel Sr., Elic Ayomanor, Garrett Wilson, Jerry Jeudy, Tank Dell, Xavier Worthy, Zachariah Branch
 
 **Bench depth:**
+- Arizona Cardinals (DEF, ARI)
 - Bo Nix (QB, DEN)
-- Breece Hall (RB, NYJ)
 - Brenton Strange (TE, JAX)
 - C.J. Stroud (QB, HOU)
-- Chicago Bears (DEF, CHI)
 - Daniel Jones (QB, ATL)
 - Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
-- Garrett Wilson (WR, NYJ)
+- Harold Fannin Jr. (TE, CLE)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
 - Jerry Jeudy (WR, CLE)
 - Kirk Cousins (QB, MIN)
 - Mike Washington Jr. (RB, LV)
 - Pat Freiermuth (TE, PIT)
+- Tank Dell (WR, HOU)
 - Xavier Worthy (WR, KC)
 - Zachariah Branch (WR, ATL)
 - Zonovan Knight (RB, ARI)
@@ -1168,11 +1167,10 @@ WAS
 **Positional Surplus (3+ players at same position):**
 - DB (3): Dane Belton, Jacob Parrish, Kamari Lassiter
 - K (3): Drew Stevens, Jason Sanders, Spencer Shrader
-- LB (3): Jacob Rodriguez, Josiah Trotter, T.J. Watt
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
 - TE (3): Colston Loveland, Oscar Delp, Tucker Kraft
-- WR (7): Caleb Douglas, Chris Bell, Christian Watson, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
+- WR (8): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
 - Ashton Jeanty (RB, LV)
@@ -1185,6 +1183,7 @@ WAS
 - Colston Loveland (TE, CHI)
 - Dane Belton (DB, NYJ)
 - Geno Smith (QB, NYJ)
+- Harrison Wallace III (WR, ARI)
 - Jalen McMillan (WR, TB)
 - Jason Sanders (K, NYJ)
 - Kyler Murray (QB, MIN)
@@ -1192,7 +1191,6 @@ WAS
 - Ray Davis (RB, BUF)
 - Seth McGowan (RB, IND)
 - Spencer Shrader (K, IND)
-- T.J. Watt (LB, PIT)
 - Tyrone Tracy Jr. (RB, NYG)
 
 ### nicoyepes (Roster 11)
