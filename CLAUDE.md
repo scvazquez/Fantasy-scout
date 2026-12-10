@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-09 12:46 PM UTC (auto sync)
+Last synced: 2026-12-10 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -333,7 +333,6 @@ Last synced: 2026-12-09 12:46 PM UTC (auto sync)
 6813
 6815
 6819
-6901
 6904
 6911
 6949
@@ -491,6 +490,7 @@ Last synced: 2026-12-09 12:46 PM UTC (auto sync)
 11646
 11647
 11655
+11678
 11682
 11685
 11687
@@ -536,6 +536,7 @@ Last synced: 2026-12-09 12:46 PM UTC (auto sync)
 12517
 12518
 12519
+12520
 12521
 12522
 12524
@@ -633,7 +634,6 @@ Last synced: 2026-12-09 12:46 PM UTC (auto sync)
 13670
 13726
 13833
-13968
 ARI
 BAL
 BUF
@@ -665,41 +665,40 @@ WAS
 
 | Slot | Player | Pos | Team | Age |
 |------|--------|-----|------|-----|
-| QB | Jayden Daniels | QB | WAS | 25 |
-| RB | Rico Dowdle | RB | PIT | 28 |
+| QB | Matthew Stafford | QB | LAR | 38 |
 | RB | Saquon Barkley | RB | PHI | 29 |
-| WR | Ladd McConkey | WR | LAC | 25 |
-| WR | Tre' Harris | WR | LAC | 24 |
+| RB | David Montgomery | RB | HOU | 29 |
+| WR | Marvin Harrison Jr. | WR | HOU | 24 |
+| WR | Jordan Addison | WR | MIN | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
-| FLEX | David Montgomery | RB | HOU | 29 |
-| FLEX | Marvin Harrison Jr. | WR | HOU | 24 |
-| FLEX | Jordan Addison | WR | MIN | 24 |
-| K | Will Reichard | K | MIN | 25 |
+| FLEX | Ladd McConkey | WR | LAC | 25 |
+| FLEX | Tre' Harris | WR | LAC | 24 |
+| FLEX | Darren Waller | TE | CAR | 34 |
+| K | Tyler Bass | K | BUF | 29 |
 | DEF | Detroit Lions | DEF | DET | ? |
+| LB | Quay Walker | LB | LV | 26 |
 | LB | Will Anderson Jr. | DL | HOU | 25 |
-| LB | (empty) | - | - | - |
+| DB | Kyle Hamilton | DB | BAL | 25 |
 | DB | Xavier McKinney | DB | GB | 28 |
-| DB | Derwin James Jr. | DB | LAC | 30 |
 
 ### Bench
 
 - Alvin Kamara (RB, NO, Age 31, 9 yr exp)
 - Christian Izien (DB, DET, Age 26, 3 yr exp)
-- Darren Waller (TE, CAR, Age 34, 11 yr exp)
+- Derwin James Jr. (DB, LAC, Age 30, 8 yr exp)
 - Edgerrin Cooper (LB, GB, Age 25, 2 yr exp)
 - Elijah Arroyo (TE, SEA, Age 23, 1 yr exp)
+- Jayden Daniels (QB, WAS, Age 25, 2 yr exp)
 - Jaylin Noel (WR, HOU, Age 24, 1 yr exp)
 - Kendrick Bourne (WR, ARI, Age 31, 9 yr exp)
-- Kyle Hamilton (DB, BAL, Age 25, 4 yr exp)
 - Kyle McCord (QB, MIA, Age 24, 1 yr exp)
 - LeQuint Allen Jr. (RB, JAX, Age 22, 1 yr exp)
 - Malik Davis (RB, DAL, Age 28, 4 yr exp)
 - Mark Andrews (TE, BAL, Age 31, 8 yr exp)
-- Matthew Stafford (QB, LAR, Age 38, 17 yr exp)
-- Quay Walker (LB, LV, Age 26, 4 yr exp)
+- Rico Dowdle (RB, PIT, Age 28, 6 yr exp)
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
-- Tyler Bass (K, BUF, Age 29, 6 yr exp)
+- Will Reichard (K, MIN, Age 25, 2 yr exp)
 - Zack Baun (LB, PHI, Age 29, 6 yr exp)
 
 ### Taxi Squad
@@ -939,7 +938,7 @@ WAS
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
 - Tykee Smith (DB, TB)
-- Joshua Metellus (DB, MIN)
+- Cooper DeJean (DB, PHI)
 
 **QB Room (7 QBs):**
 - Anthony Richardson Sr. (IND)
@@ -1142,18 +1141,18 @@ WAS
 **Starters:**
 - Cam Ward (QB, TEN)
 - Chris Rodriguez Jr. (RB, JAX)
-- Devin Singletary (RB, NYG)
+- Ashton Jeanty (RB, LV)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
 - Tucker Kraft (TE, GB)
 - Christian Watson (WR, GB)
 - Caleb Douglas (WR, MIA)
 - Jordyn Tyson (WR, NO)
-- Drew Stevens (K, WAS)
+- Jason Sanders (K, NYJ)
 - Tampa Bay Buccaneers (DEF, TB)
 - Josiah Trotter (LB, TB)
 - Jacob Rodriguez (LB, MIA)
-- Jacob Parrish (DB, TB)
+- Dane Belton (DB, NYJ)
 - Kamari Lassiter (DB, HOU)
 
 **QB Room (6 QBs):**
@@ -1166,14 +1165,12 @@ WAS
 
 **Positional Surplus (3+ players at same position):**
 - DB (3): Dane Belton, Jacob Parrish, Kamari Lassiter
-- K (3): Drew Stevens, Jason Sanders, Spencer Shrader
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
 - TE (3): Colston Loveland, Oscar Delp, Tucker Kraft
-- WR (8): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
+- WR (9): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers, Xavier Restrepo
 
 **Bench depth:**
-- Ashton Jeanty (RB, LV)
 - Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
 - Cade Klubnik (QB, NYJ)
@@ -1181,17 +1178,18 @@ WAS
 - Chris Bell (WR, MIA)
 - Cole Payton (QB, PHI)
 - Colston Loveland (TE, CHI)
-- Dane Belton (DB, NYJ)
+- Devin Singletary (RB, NYG)
 - Geno Smith (QB, NYJ)
 - Harrison Wallace III (WR, ARI)
+- Jacob Parrish (DB, TB)
 - Jalen McMillan (WR, TB)
-- Jason Sanders (K, NYJ)
 - Kyler Murray (QB, MIN)
 - Oscar Delp (TE, NO)
 - Ray Davis (RB, BUF)
 - Seth McGowan (RB, IND)
 - Spencer Shrader (K, IND)
 - Tyrone Tracy Jr. (RB, NYG)
+- Xavier Restrepo (WR, TEN)
 
 ### nicoyepes (Roster 11)
 
