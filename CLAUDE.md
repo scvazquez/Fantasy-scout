@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-10 12:46 PM UTC (auto sync)
+Last synced: 2026-12-11 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -454,7 +454,6 @@ Last synced: 2026-12-10 12:46 PM UTC (auto sync)
 11292
 11427
 11533
-11539
 11557
 11559
 11560
@@ -634,9 +633,11 @@ Last synced: 2026-12-10 12:46 PM UTC (auto sync)
 13670
 13726
 13833
+13968
 ARI
 BAL
 BUF
+CAR
 CHI
 CIN
 CLE
@@ -656,7 +657,6 @@ PIT
 SEA
 SF
 TB
-WAS
 ```
 
 ## My Roster — Scvazquez (Roster 9)
@@ -665,36 +665,36 @@ WAS
 
 | Slot | Player | Pos | Team | Age |
 |------|--------|-----|------|-----|
-| QB | Matthew Stafford | QB | LAR | 38 |
+| QB | Jayden Daniels | QB | WAS | 25 |
 | RB | Saquon Barkley | RB | PHI | 29 |
-| RB | David Montgomery | RB | HOU | 29 |
+| RB | Alvin Kamara | RB | NO | 31 |
 | WR | Marvin Harrison Jr. | WR | HOU | 24 |
 | WR | Jordan Addison | WR | MIN | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
-| FLEX | Ladd McConkey | WR | LAC | 25 |
 | FLEX | Tre' Harris | WR | LAC | 24 |
+| FLEX | Ladd McConkey | WR | LAC | 25 |
 | FLEX | Darren Waller | TE | CAR | 34 |
 | K | Tyler Bass | K | BUF | 29 |
 | DEF | Detroit Lions | DEF | DET | ? |
-| LB | Quay Walker | LB | LV | 26 |
 | LB | Will Anderson Jr. | DL | HOU | 25 |
+| LB | Quay Walker | LB | LV | 26 |
 | DB | Kyle Hamilton | DB | BAL | 25 |
 | DB | Xavier McKinney | DB | GB | 28 |
 
 ### Bench
 
-- Alvin Kamara (RB, NO, Age 31, 9 yr exp)
 - Christian Izien (DB, DET, Age 26, 3 yr exp)
+- David Montgomery (RB, HOU, Age 29, 7 yr exp)
 - Derwin James Jr. (DB, LAC, Age 30, 8 yr exp)
 - Edgerrin Cooper (LB, GB, Age 25, 2 yr exp)
 - Elijah Arroyo (TE, SEA, Age 23, 1 yr exp)
-- Jayden Daniels (QB, WAS, Age 25, 2 yr exp)
 - Jaylin Noel (WR, HOU, Age 24, 1 yr exp)
 - Kendrick Bourne (WR, ARI, Age 31, 9 yr exp)
 - Kyle McCord (QB, MIA, Age 24, 1 yr exp)
 - LeQuint Allen Jr. (RB, JAX, Age 22, 1 yr exp)
 - Malik Davis (RB, DAL, Age 28, 4 yr exp)
 - Mark Andrews (TE, BAL, Age 31, 8 yr exp)
+- Matthew Stafford (QB, LAR, Age 38, 17 yr exp)
 - Rico Dowdle (RB, PIT, Age 28, 6 yr exp)
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
@@ -826,10 +826,10 @@ WAS
 - Carnell Tate (WR, TEN)
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
-- Kyle Monangai (RB, CHI)
-- Treylon Burks (WR, WAS)
+- Brock Bowers (TE, LV)
+- Bhayshul Tuten (RB, JAX)
 - Dominic Zvada (K, NYG)
-- Washington Commanders (DEF, WAS)
+- Carolina Panthers (DEF, CAR)
 - Sonny Styles (LB, WAS)
 - Andrew Van Ginkel (LB, MIN)
 - Jaquan Brisker (DB, PIT)
@@ -848,9 +848,7 @@ WAS
 
 **Bench depth:**
 - Antonio Williams (WR, WAS)
-- Bhayshul Tuten (RB, JAX)
 - Brian Thomas Jr. (WR, JAX)
-- Brock Bowers (TE, LV)
 - Camden Brown (WR, DAL)
 - Dare Ogunbowale (RB, HOU)
 - Darius Cooper (WR, PHI)
@@ -862,9 +860,11 @@ WAS
 - Jadarian Price (RB, SEA)
 - Jaxson Dart (QB, NYG)
 - Kayshon Boutte (WR, HOU)
+- Kyle Monangai (RB, CHI)
 - Michael Penix Jr. (QB, ATL)
 - Quentin Johnston (WR, LAC)
 - Ricky Pearsall (WR, SF)
+- Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
 
 ### Bombas (Roster 4)
@@ -933,7 +933,6 @@ WAS
 - Parker Washington (WR, JAX)
 - Jalen Coker (WR, CAR)
 - Derrick Henry (RB, BAL)
-- Jake Bates (K, DET)
 - Jacksonville Jaguars (DEF, JAX)
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
@@ -961,6 +960,7 @@ WAS
 - Chig Okonkwo (TE, WAS)
 - Dak Prescott (QB, DAL)
 - Dalton Schultz (TE, HOU)
+- Drew Stevens (K, WAS)
 - Elijah Sarratt (WR, BAL)
 - Jacoby Brissett (QB, BAL)
 - Jalon Daniels (QB, TB)
