@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-11 12:46 PM UTC (auto sync)
+Last synced: 2026-12-12 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -267,6 +267,7 @@ Last synced: 2026-12-11 12:46 PM UTC (auto sync)
 3294
 3451
 3634
+4018
 4033
 4034
 4035
@@ -401,7 +402,6 @@ Last synced: 2026-12-11 12:46 PM UTC (auto sync)
 8330
 8339
 8359
-8392
 8395
 8408
 8676
@@ -432,7 +432,6 @@ Last synced: 2026-12-11 12:46 PM UTC (auto sync)
 9753
 9754
 9756
-9757
 9758
 9997
 10213
@@ -446,6 +445,7 @@ Last synced: 2026-12-11 12:46 PM UTC (auto sync)
 10857
 10859
 10880
+10891
 10892
 10927
 10949
@@ -713,12 +713,12 @@ TB
 **Starters:**
 - Joe Burrow (QB, CIN)
 - Jahmyr Gibbs (RB, DET)
-- Ollie Gordon II (RB, MIA)
+- Bucky Irving (RB, TB)
 - DJ Moore (WR, BUF)
 - DeVonta Smith (WR, PHI)
 - George Kittle (TE, SF)
 - Ted Hurst III (WR, TB)
-- Bucky Irving (RB, TB)
+- Isaac TeSlaa (WR, DET)
 - AJ Barner (TE, SEA)
 - Cairo Santos (K, CHI)
 - Los Angeles Rams (DEF, LAR)
@@ -742,7 +742,6 @@ TB
 - Barion Brown (WR, NO)
 - Chris Brazzell II (WR, CAR)
 - Emari Demercado (RB, HOU)
-- Isaac TeSlaa (WR, DET)
 - J'Mari Taylor (RB, JAX)
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
@@ -752,6 +751,7 @@ TB
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
 - New York Jets (DEF, NYJ)
+- Ollie Gordon II (RB, MIA)
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
@@ -884,7 +884,7 @@ TB
 - Alex Singleton (LB, DEN)
 - Jordyn Brooks (LB, MIA)
 - Jordan Battle (DB, CIN)
-- Nick Cross (DB, WAS)
+- Devon Witherspoon (DB, SEA)
 
 **QB Room (4 QBs):**
 - Carson Beck (ARI)
@@ -894,7 +894,7 @@ TB
 
 **Positional Surplus (3+ players at same position):**
 - QB (4): Carson Beck, Fernando Mendoza, Malik Willis, Spencer Rattler
-- RB (7): Braelon Allen, Demond Claiborne, J.K. Dobbins, Kaleb Johnson, Kaytron Allen, Kendre Miller, RJ Harvey
+- RB (7): Braelon Allen, Demond Claiborne, J.K. Dobbins, Joe Mixon, Kaleb Johnson, Kaytron Allen, RJ Harvey
 - TE (4): Darnell Washington, Kenyon Sadiq, Oronde Gadsden, Tyler Higbee
 - WR (15): Adonai Mitchell, Brandon Aiyuk, Dontayvion Wicks, Germie Bernard, Jack Bech, Jayden Higgins, Jordan Watkins, Josh Cameron, KC Concepcion Jr., Keon Coleman, Malachi Fields, Omar Cooper Jr., Rashod Bateman, Reggie Virgil, Tre Tucker
 
@@ -908,11 +908,11 @@ TB
 - J.K. Dobbins (RB, JAX)
 - Jack Bech (WR, LV)
 - Jayden Higgins (WR, HOU)
+- Joe Mixon (RB, SEA)
 - Jordan Watkins (WR, SF)
 - Josh Cameron (WR, JAX)
 - Kaleb Johnson (RB, GB)
 - Kaytron Allen (RB, MIA)
-- Kendre Miller (RB, DAL)
 - Kenyon Sadiq (TE, NYJ)
 - Keon Coleman (WR, BUF)
 - Malik Willis (QB, MIA)
