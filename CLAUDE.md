@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-12 12:46 PM UTC (auto sync)
+Last synced: 2026-12-13 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -552,7 +552,6 @@ Last synced: 2026-12-12 12:46 PM UTC (auto sync)
 12543
 12544
 12545
-12547
 12591
 12605
 12617
@@ -668,16 +667,16 @@ TB
 | QB | Jayden Daniels | QB | WAS | 25 |
 | RB | Saquon Barkley | RB | PHI | 29 |
 | RB | Alvin Kamara | RB | NO | 31 |
-| WR | Marvin Harrison Jr. | WR | HOU | 24 |
 | WR | Jordan Addison | WR | MIN | 24 |
+| WR | Marvin Harrison Jr. | WR | HOU | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
-| FLEX | Tre' Harris | WR | LAC | 24 |
 | FLEX | Ladd McConkey | WR | LAC | 25 |
+| FLEX | Tre' Harris | WR | LAC | 24 |
 | FLEX | Darren Waller | TE | CAR | 34 |
 | K | Tyler Bass | K | BUF | 29 |
 | DEF | Detroit Lions | DEF | DET | ? |
-| LB | Will Anderson Jr. | DL | HOU | 25 |
 | LB | Quay Walker | LB | LV | 26 |
+| LB | Will Anderson Jr. | DL | HOU | 25 |
 | DB | Kyle Hamilton | DB | BAL | 25 |
 | DB | Xavier McKinney | DB | GB | 28 |
 
@@ -791,7 +790,7 @@ TB
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
-- WR (8): Denzel Boston, Justin Jefferson, Kyle Williams, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
+- WR (7): Denzel Boston, Justin Jefferson, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
 - Corey Kiner (RB, NE)
@@ -803,7 +802,6 @@ TB
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
-- Kyle Williams (WR, NE)
 - Luther Burden III (WR, CHI)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
@@ -1140,7 +1138,7 @@ TB
 
 **Starters:**
 - Cam Ward (QB, TEN)
-- Chris Rodriguez Jr. (RB, JAX)
+- Cam Skattebo (RB, NYG)
 - Ashton Jeanty (RB, LV)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
@@ -1174,8 +1172,8 @@ TB
 - Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
 - Cade Klubnik (QB, NYJ)
-- Cam Skattebo (RB, NYG)
 - Chris Bell (WR, MIA)
+- Chris Rodriguez Jr. (RB, JAX)
 - Cole Payton (QB, PHI)
 - Colston Loveland (TE, CHI)
 - Devin Singletary (RB, NYG)
