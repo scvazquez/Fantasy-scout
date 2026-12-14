@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-13 12:46 PM UTC (auto sync)
+Last synced: 2026-12-14 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -360,7 +360,6 @@ Last synced: 2026-12-13 12:46 PM UTC (auto sync)
 7640
 7648
 7672
-7812
 7839
 8110
 8111
@@ -506,6 +505,7 @@ Last synced: 2026-12-13 12:46 PM UTC (auto sync)
 12457
 12469
 12471
+12472
 12474
 12481
 12482
@@ -535,7 +535,6 @@ Last synced: 2026-12-13 12:46 PM UTC (auto sync)
 12517
 12518
 12519
-12520
 12521
 12522
 12524
@@ -553,7 +552,6 @@ Last synced: 2026-12-13 12:46 PM UTC (auto sync)
 12544
 12545
 12591
-12605
 12617
 12634
 12646
@@ -666,23 +664,25 @@ TB
 |------|--------|-----|------|-----|
 | QB | Jayden Daniels | QB | WAS | 25 |
 | RB | Saquon Barkley | RB | PHI | 29 |
-| RB | Alvin Kamara | RB | NO | 31 |
+| RB | Rico Dowdle | RB | PIT | 28 |
 | WR | Jordan Addison | WR | MIN | 24 |
 | WR | Marvin Harrison Jr. | WR | HOU | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
+| FLEX | Mark Andrews | TE | BAL | 31 |
 | FLEX | Ladd McConkey | WR | LAC | 25 |
-| FLEX | Tre' Harris | WR | LAC | 24 |
-| FLEX | Darren Waller | TE | CAR | 34 |
+| FLEX | LeQuint Allen Jr. | RB | JAX | 22 |
 | K | Tyler Bass | K | BUF | 29 |
 | DEF | Detroit Lions | DEF | DET | ? |
-| LB | Quay Walker | LB | LV | 26 |
 | LB | Will Anderson Jr. | DL | HOU | 25 |
+| LB | Quay Walker | LB | LV | 26 |
 | DB | Kyle Hamilton | DB | BAL | 25 |
 | DB | Xavier McKinney | DB | GB | 28 |
 
 ### Bench
 
+- Alvin Kamara (RB, NO, Age 31, 9 yr exp)
 - Christian Izien (DB, DET, Age 26, 3 yr exp)
+- Darren Waller (TE, CAR, Age 34, 11 yr exp)
 - David Montgomery (RB, HOU, Age 29, 7 yr exp)
 - Derwin James Jr. (DB, LAC, Age 30, 8 yr exp)
 - Edgerrin Cooper (LB, GB, Age 25, 2 yr exp)
@@ -690,13 +690,11 @@ TB
 - Jaylin Noel (WR, HOU, Age 24, 1 yr exp)
 - Kendrick Bourne (WR, ARI, Age 31, 9 yr exp)
 - Kyle McCord (QB, MIA, Age 24, 1 yr exp)
-- LeQuint Allen Jr. (RB, JAX, Age 22, 1 yr exp)
 - Malik Davis (RB, DAL, Age 28, 4 yr exp)
-- Mark Andrews (TE, BAL, Age 31, 8 yr exp)
 - Matthew Stafford (QB, LAR, Age 38, 17 yr exp)
-- Rico Dowdle (RB, PIT, Age 28, 6 yr exp)
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
+- Tre' Harris (WR, LAC, Age 24, 1 yr exp)
 - Will Reichard (K, MIN, Age 25, 2 yr exp)
 - Zack Baun (LB, PHI, Age 29, 6 yr exp)
 
@@ -711,7 +709,7 @@ TB
 
 **Starters:**
 - Joe Burrow (QB, CIN)
-- Jahmyr Gibbs (RB, DET)
+- Raheim Sanders (RB, CLE)
 - Bucky Irving (RB, TB)
 - DJ Moore (WR, BUF)
 - DeVonta Smith (WR, PHI)
@@ -733,15 +731,16 @@ TB
 
 **Positional Surplus (3+ players at same position):**
 - QB (3): Joe Burrow, Jordan Love, Shedeur Sanders
-- RB (7): Bucky Irving, Emari Demercado, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, TreVeyon Henderson
+- RB (8): Bucky Irving, Emari Demercado, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
 - TE (3): AJ Barner, George Kittle, Jake Tonges
-- WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Simi Fehoko, Skyler Bell, Ted Hurst III, Tory Horton, Zavion Thomas
+- WR (15): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Zavion Thomas
 
 **Bench depth:**
 - Barion Brown (WR, NO)
 - Chris Brazzell II (WR, CAR)
 - Emari Demercado (RB, HOU)
 - J'Mari Taylor (RB, JAX)
+- Jahmyr Gibbs (RB, DET)
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
@@ -754,7 +753,6 @@ TB
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
-- Simi Fehoko (WR, ARI)
 - Skyler Bell (WR, BUF)
 - Tory Horton (WR, SEA)
 - TreVeyon Henderson (RB, NE)
@@ -767,11 +765,11 @@ TB
 - Kenneth Walker III (RB, KC)
 - Rhamondre Stevenson (RB, NE)
 - Justin Jefferson (WR, MIN)
-- Mike Evans (WR, SF)
+- Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
 - Blake Corum (RB, LAR)
 - Zach Charbonnet (RB, SEA)
-- Tetairoa McMillan (WR, CAR)
+- Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
 - Las Vegas Raiders (DEF, LV)
 - Quincy Williams (LB, CLE)
@@ -802,7 +800,7 @@ TB
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
-- Luther Burden III (WR, CHI)
+- Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
@@ -825,7 +823,7 @@ TB
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Bhayshul Tuten (RB, JAX)
+- Quentin Johnston (WR, LAC)
 - Dominic Zvada (K, NYG)
 - Carolina Panthers (DEF, CAR)
 - Sonny Styles (LB, WAS)
@@ -846,6 +844,7 @@ TB
 
 **Bench depth:**
 - Antonio Williams (WR, WAS)
+- Bhayshul Tuten (RB, JAX)
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
 - Dare Ogunbowale (RB, HOU)
@@ -860,7 +859,6 @@ TB
 - Kayshon Boutte (WR, HOU)
 - Kyle Monangai (RB, CHI)
 - Michael Penix Jr. (QB, ATL)
-- Quentin Johnston (WR, LAC)
 - Ricky Pearsall (WR, SF)
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
@@ -928,9 +926,10 @@ TB
 - Jaxon Smith-Njigba (WR, SEA)
 - Rashee Rice (WR, KC)
 - Cade Otton (TE, TB)
-- Parker Washington (WR, JAX)
+- Omarion Hampton (RB, LAC)
 - Jalen Coker (WR, CAR)
 - Derrick Henry (RB, BAL)
+- Drew Stevens (K, WAS)
 - Jacksonville Jaguars (DEF, JAX)
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
@@ -958,7 +957,6 @@ TB
 - Chig Okonkwo (TE, WAS)
 - Dak Prescott (QB, DAL)
 - Dalton Schultz (TE, HOU)
-- Drew Stevens (K, WAS)
 - Elijah Sarratt (WR, BAL)
 - Jacoby Brissett (QB, BAL)
 - Jalon Daniels (QB, TB)
@@ -970,7 +968,7 @@ TB
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
-- Omarion Hampton (RB, LAC)
+- Parker Washington (WR, JAX)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
@@ -1162,11 +1160,10 @@ TB
 - Kyler Murray (MIN)
 
 **Positional Surplus (3+ players at same position):**
-- DB (3): Dane Belton, Jacob Parrish, Kamari Lassiter
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
 - TE (3): Colston Loveland, Oscar Delp, Tucker Kraft
-- WR (9): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers, Xavier Restrepo
+- WR (8): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
 - Audric Estime (RB, NO)
@@ -1179,7 +1176,6 @@ TB
 - Devin Singletary (RB, NYG)
 - Geno Smith (QB, NYJ)
 - Harrison Wallace III (WR, ARI)
-- Jacob Parrish (DB, TB)
 - Jalen McMillan (WR, TB)
 - Kyler Murray (QB, MIN)
 - Oscar Delp (TE, NO)
@@ -1187,7 +1183,6 @@ TB
 - Seth McGowan (RB, IND)
 - Spencer Shrader (K, IND)
 - Tyrone Tracy Jr. (RB, NYG)
-- Xavier Restrepo (WR, TEN)
 
 ### nicoyepes (Roster 11)
 
