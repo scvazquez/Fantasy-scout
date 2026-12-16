@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-15 12:46 PM UTC (auto sync)
+Last synced: 2026-12-16 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -318,7 +318,7 @@ Last synced: 2026-12-15 12:46 PM UTC (auto sync)
 6130
 6141
 6183
-6214
+6217
 6650
 6770
 6783
@@ -360,6 +360,7 @@ Last synced: 2026-12-15 12:46 PM UTC (auto sync)
 7640
 7648
 7672
+7694
 7839
 8110
 8111
@@ -493,7 +494,6 @@ Last synced: 2026-12-15 12:46 PM UTC (auto sync)
 11685
 11687
 11705
-11710
 11727
 11729
 11739
@@ -535,6 +535,7 @@ Last synced: 2026-12-15 12:46 PM UTC (auto sync)
 12517
 12518
 12519
+12520
 12521
 12522
 12524
@@ -634,7 +635,6 @@ Last synced: 2026-12-15 12:46 PM UTC (auto sync)
 ARI
 BAL
 BUF
-CAR
 CHI
 CIN
 CLE
@@ -654,6 +654,7 @@ PIT
 SEA
 SF
 TB
+WAS
 ```
 
 ## My Roster — Scvazquez (Roster 9)
@@ -721,7 +722,6 @@ TB
 - Los Angeles Rams (DEF, LAR)
 - Devin Lloyd (LB, CAR)
 - Dre Greenlaw (LB, SF)
-- Calen Bullock (DB, HOU)
 - Dillon Thieneman (DB, CHI)
 
 **QB Room (3 QBs):**
@@ -733,7 +733,7 @@ TB
 - QB (3): Joe Burrow, Jordan Love, Shedeur Sanders
 - RB (8): Bucky Irving, Emari Demercado, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
 - TE (3): AJ Barner, George Kittle, Jake Tonges
-- WR (15): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Zavion Thomas
+- WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Xavier Restrepo, Zavion Thomas
 
 **Bench depth:**
 - Barion Brown (WR, NO)
@@ -756,6 +756,7 @@ TB
 - Skyler Bell (WR, BUF)
 - Tory Horton (WR, SEA)
 - TreVeyon Henderson (RB, NE)
+- Xavier Restrepo (WR, TEN)
 - Zavion Thomas (WR, CHI)
 
 ### JQuinna10 (Roster 2)
@@ -763,16 +764,16 @@ TB
 **Starters:**
 - Baker Mayfield (QB, TB)
 - Kenneth Walker III (RB, KC)
-- Rhamondre Stevenson (RB, NE)
+- Blake Corum (RB, LAR)
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
-- Blake Corum (RB, LAR)
+- Mike Evans (WR, SF)
 - Zach Charbonnet (RB, SEA)
 - Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
-- Las Vegas Raiders (DEF, LV)
-- Quincy Williams (LB, CLE)
+- San Francisco 49ers (DEF, SF)
+- Blake Cashman (LB, MIN)
 - Nakobe Dean (LB, LV)
 - Travis Hunter (DB, JAX)
 - Marcus Jones (DB, NE)
@@ -800,12 +801,12 @@ TB
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
-- Mike Evans (WR, SF)
+- Las Vegas Raiders (DEF, LV)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
+- Rhamondre Stevenson (RB, NE)
 - Romeo Doubs (WR, NE)
-- San Francisco 49ers (DEF, SF)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
 - Travis Etienne Jr. (RB, NO)
@@ -817,7 +818,7 @@ TB
 **Starters:**
 - Jared Goff (QB, DET)
 - James Cook III (RB, BUF)
-- Woody Marks (RB, HOU)
+- Bhayshul Tuten (RB, JAX)
 - Matthew Golden (WR, GB)
 - Carnell Tate (WR, TEN)
 - Travis Kelce (TE, KC)
@@ -825,7 +826,7 @@ TB
 - Brock Bowers (TE, LV)
 - Quentin Johnston (WR, LAC)
 - Dominic Zvada (K, NYG)
-- Carolina Panthers (DEF, CAR)
+- Washington Commanders (DEF, WAS)
 - Sonny Styles (LB, WAS)
 - Andrew Van Ginkel (LB, MIN)
 - Jaquan Brisker (DB, PIT)
@@ -844,7 +845,6 @@ TB
 
 **Bench depth:**
 - Antonio Williams (WR, WAS)
-- Bhayshul Tuten (RB, JAX)
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
 - Dare Ogunbowale (RB, HOU)
@@ -862,6 +862,7 @@ TB
 - Ricky Pearsall (WR, SF)
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
+- Woody Marks (RB, HOU)
 
 ### Bombas (Roster 4)
 
@@ -1030,14 +1031,14 @@ TB
 - Caleb Williams (QB, CHI)
 - Chase Brown (RB, CIN)
 - Jaylen Warren (RB, PIT)
-- George Pickens (WR, DAL)
-- Amon-Ra St. Brown (WR, DET)
-- Gunnar Helm (TE, TEN)
-- Konata Mumpfield (WR, LAR)
 - CeeDee Lamb (WR, DAL)
+- Amon-Ra St. Brown (WR, DET)
+- Tyler Warren (TE, IND)
+- Khalil Shakir (WR, BUF)
+- George Pickens (WR, DAL)
 - Drake London (WR, ATL)
 - Ka'imi Fairbairn (K, HOU)
-- Denver Broncos (DEF, DEN)
+- Green Bay Packers (DEF, GB)
 - Anthony Hill Jr. (LB, TEN)
 - Payton Wilson (LB, PIT)
 - Evan Williams (DB, GB)
@@ -1062,13 +1063,14 @@ TB
 - Cincinnati Bengals (DEF, CIN)
 - David Bailey (LB, NYJ)
 - De'Von Achane (RB, MIA)
+- Denver Broncos (DEF, DEN)
 - Drew Allar (QB, PIT)
-- Green Bay Packers (DEF, GB)
+- Gunnar Helm (TE, TEN)
 - Jaylen Wright (RB, MIA)
 - Jordan Mason (RB, MIN)
 - Keenan Allen (WR, SF)
 - Kenny Gainwell (RB, TB)
-- Khalil Shakir (WR, BUF)
+- Konata Mumpfield (WR, LAR)
 - Malik Washington (WR, MIA)
 - Mason Taylor (TE, NYJ)
 - Matt Hibner (TE, BAL)
@@ -1078,7 +1080,6 @@ TB
 - Sam Darnold (QB, SEA)
 - Sam Roush (TE, CHI)
 - Tyler Shough (QB, NO)
-- Tyler Warren (TE, IND)
 
 ### DRoj (Roster 8)
 
@@ -1140,7 +1141,7 @@ TB
 - Ashton Jeanty (RB, LV)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
-- Tucker Kraft (TE, GB)
+- Tommy Tremble (TE, CAR)
 - Christian Watson (WR, GB)
 - Caleb Douglas (WR, MIA)
 - Jordyn Tyson (WR, NO)
@@ -1162,7 +1163,7 @@ TB
 **Positional Surplus (3+ players at same position):**
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
-- TE (3): Colston Loveland, Oscar Delp, Tucker Kraft
+- TE (4): Colston Loveland, Oscar Delp, Tommy Tremble, Tucker Kraft
 - WR (8): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
@@ -1182,6 +1183,7 @@ TB
 - Ray Davis (RB, BUF)
 - Seth McGowan (RB, IND)
 - Spencer Shrader (K, IND)
+- Tucker Kraft (TE, GB)
 - Tyrone Tracy Jr. (RB, NYG)
 
 ### nicoyepes (Roster 11)
