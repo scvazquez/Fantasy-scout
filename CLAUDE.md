@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-16 12:46 PM UTC (auto sync)
+Last synced: 2026-12-17 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -450,7 +450,6 @@ Last synced: 2026-12-16 12:46 PM UTC (auto sync)
 10927
 10949
 11034
-11199
 11292
 11427
 11533
@@ -497,6 +496,7 @@ Last synced: 2026-12-16 12:46 PM UTC (auto sync)
 11727
 11729
 11739
+11762
 11783
 11786
 11792
@@ -558,6 +558,7 @@ Last synced: 2026-12-16 12:46 PM UTC (auto sync)
 12646
 12718
 12773
+12787
 13150
 13264
 13268
@@ -731,21 +732,21 @@ WAS
 
 **Positional Surplus (3+ players at same position):**
 - QB (3): Joe Burrow, Jordan Love, Shedeur Sanders
-- RB (8): Bucky Irving, Emari Demercado, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
+- RB (8): Bucky Irving, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Josh Williams, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
 - TE (3): AJ Barner, George Kittle, Jake Tonges
 - WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Xavier Restrepo, Zavion Thomas
 
 **Bench depth:**
 - Barion Brown (WR, NO)
 - Chris Brazzell II (WR, CAR)
-- Emari Demercado (RB, HOU)
 - J'Mari Taylor (RB, JAX)
 - Jahmyr Gibbs (RB, DET)
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
-- Jaydon Blue (RB, FA)
+- Jaydon Blue (RB, NO)
 - Jordan Love (QB, GB)
+- Josh Williams (RB, TB)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
 - New York Jets (DEF, NYJ)
@@ -847,7 +848,7 @@ WAS
 - Antonio Williams (WR, WAS)
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
-- Dare Ogunbowale (RB, HOU)
+- Dare Ogunbowale (RB, FA)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
@@ -1040,7 +1041,7 @@ WAS
 - Ka'imi Fairbairn (K, HOU)
 - Green Bay Packers (DEF, GB)
 - Anthony Hill Jr. (LB, TEN)
-- Payton Wilson (LB, PIT)
+- David Bailey (LB, NYJ)
 - Evan Williams (DB, GB)
 - Quentin Lake (DB, LAR)
 
@@ -1061,7 +1062,6 @@ WAS
 **Bench depth:**
 - Bryce Lance (WR, NO)
 - Cincinnati Bengals (DEF, CIN)
-- David Bailey (LB, NYJ)
 - De'Von Achane (RB, MIA)
 - Denver Broncos (DEF, DEN)
 - Drew Allar (QB, PIT)
@@ -1075,6 +1075,7 @@ WAS
 - Mason Taylor (TE, NYJ)
 - Matt Hibner (TE, BAL)
 - Max Klare (TE, LAR)
+- Payton Wilson (LB, PIT)
 - Pittsburgh Steelers (DEF, PIT)
 - Rashid Shaheed (WR, SEA)
 - Sam Darnold (QB, SEA)
@@ -1164,9 +1165,10 @@ WAS
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
 - TE (4): Colston Loveland, Oscar Delp, Tommy Tremble, Tucker Kraft
-- WR (8): Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
+- WR (9): Anthony Gould, Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
+- Anthony Gould (WR, IND)
 - Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
 - Cade Klubnik (QB, NYJ)
