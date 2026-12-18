@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-17 12:46 PM UTC (auto sync)
+Last synced: 2026-12-18 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -552,6 +552,7 @@ Last synced: 2026-12-17 12:46 PM UTC (auto sync)
 12543
 12544
 12545
+12578
 12591
 12617
 12634
@@ -646,7 +647,6 @@ HOU
 JAX
 KC
 LAR
-LV
 MIN
 NE
 NYJ
@@ -664,7 +664,7 @@ WAS
 
 | Slot | Player | Pos | Team | Age |
 |------|--------|-----|------|-----|
-| QB | Jayden Daniels | QB | WAS | 25 |
+| QB | Jayden Daniels | QB | WAS | 26 |
 | RB | Saquon Barkley | RB | PHI | 29 |
 | RB | Rico Dowdle | RB | PIT | 28 |
 | WR | Jordan Addison | WR | MIN | 24 |
@@ -769,7 +769,7 @@ WAS
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
-- Mike Evans (WR, SF)
+- Rhamondre Stevenson (RB, NE)
 - Zach Charbonnet (RB, SEA)
 - Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
@@ -786,13 +786,15 @@ WAS
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DEF (4): Houston Texans, Las Vegas Raiders, New England Patriots, San Francisco 49ers
+- DEF (3): Houston Texans, New England Patriots, San Francisco 49ers
+- LB (3): Blake Cashman, Carson Schwesinger, Nakobe Dean
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
 - RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (7): Denzel Boston, Justin Jefferson, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
+- Carson Schwesinger (LB, CLE)
 - Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -802,11 +804,10 @@ WAS
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
-- Las Vegas Raiders (DEF, LV)
+- Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
-- Rhamondre Stevenson (RB, NE)
 - Romeo Doubs (WR, NE)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
