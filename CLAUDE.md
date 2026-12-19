@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-18 12:45 PM UTC (auto sync)
+Last synced: 2026-12-19 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -452,6 +452,7 @@ Last synced: 2026-12-18 12:45 PM UTC (auto sync)
 11034
 11292
 11427
+11435
 11533
 11557
 11559
@@ -765,12 +766,12 @@ WAS
 **Starters:**
 - Baker Mayfield (QB, TB)
 - Kenneth Walker III (RB, KC)
-- Blake Corum (RB, LAR)
+- Zach Charbonnet (RB, SEA)
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
 - Rhamondre Stevenson (RB, NE)
-- Zach Charbonnet (RB, SEA)
+- Blake Corum (RB, LAR)
 - Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
 - San Francisco 49ers (DEF, SF)
@@ -789,7 +790,7 @@ WAS
 - DEF (3): Houston Texans, New England Patriots, San Francisco 49ers
 - LB (3): Blake Cashman, Carson Schwesinger, Nakobe Dean
 - QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
-- RB (11): Blake Corum, Corey Kiner, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
+- RB (12): Blake Corum, Corey Kiner, Emanuel Wilson, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (7): Denzel Boston, Justin Jefferson, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
@@ -801,6 +802,7 @@ WAS
 - Drake Maye (QB, NE)
 - Eli Raridon (TE, NE)
 - Eli Stowers (TE, PHI)
+- Emanuel Wilson (RB, SEA)
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
@@ -985,7 +987,7 @@ WAS
 - Bijan Robinson (RB, ATL)
 - Tee Higgins (WR, CIN)
 - Stefon Diggs (WR, WAS)
-- Juwan Johnson (TE, NO)
+- Trey McBride (TE, ARI)
 - Jaylen Waddle (WR, DEN)
 - Josh Downs (WR, KC)
 - Josh Jacobs (RB, GB)
@@ -1015,6 +1017,7 @@ WAS
 - Dont'e Thornton Jr. (WR, LV)
 - Greg Dulcich (TE, MIA)
 - Jalen Hurts (QB, PHI)
+- Juwan Johnson (TE, NO)
 - Kalif Raymond (WR, CHI)
 - Laquon Treadwell (WR, IND)
 - Michael Pittman Jr. (WR, PIT)
@@ -1023,7 +1026,6 @@ WAS
 - Sione Vaki (RB, DET)
 - Stetson Bennett IV (QB, LAR)
 - Tez Johnson (WR, TB)
-- Trey McBride (TE, ARI)
 - Ty Johnson (RB, BUF)
 - Tyler Goodson (RB, DAL)
 
