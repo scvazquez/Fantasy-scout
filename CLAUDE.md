@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-19 12:46 PM UTC (auto sync)
+Last synced: 2026-12-20 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -315,6 +315,7 @@ Last synced: 2026-12-19 12:46 PM UTC (auto sync)
 5995
 6039
 6056
+6083
 6130
 6141
 6183
@@ -633,7 +634,6 @@ Last synced: 2026-12-19 12:46 PM UTC (auto sync)
 13602
 13670
 13726
-13833
 13968
 ARI
 BAL
@@ -712,14 +712,14 @@ WAS
 
 **Starters:**
 - Joe Burrow (QB, CIN)
+- Jahmyr Gibbs (RB, DET)
 - Raheim Sanders (RB, CLE)
-- Bucky Irving (RB, TB)
 - DJ Moore (WR, BUF)
 - DeVonta Smith (WR, PHI)
 - George Kittle (TE, SF)
 - Ted Hurst III (WR, TB)
-- Isaac TeSlaa (WR, DET)
-- AJ Barner (TE, SEA)
+- Ollie Gordon II (RB, MIA)
+- Xavier Restrepo (WR, TEN)
 - Cairo Santos (K, CHI)
 - Los Angeles Rams (DEF, LAR)
 - Devin Lloyd (LB, CAR)
@@ -738,10 +738,12 @@ WAS
 - WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Xavier Restrepo, Zavion Thomas
 
 **Bench depth:**
+- AJ Barner (TE, SEA)
 - Barion Brown (WR, NO)
+- Bucky Irving (RB, TB)
 - Chris Brazzell II (WR, CAR)
+- Isaac TeSlaa (WR, DET)
 - J'Mari Taylor (RB, JAX)
-- Jahmyr Gibbs (RB, DET)
 - Jake Tonges (TE, SF)
 - Jalen Brooks (WR, ARI)
 - Jayden Reed (WR, GB)
@@ -751,14 +753,12 @@ WAS
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
 - New York Jets (DEF, NYJ)
-- Ollie Gordon II (RB, MIA)
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
 - Skyler Bell (WR, BUF)
 - Tory Horton (WR, SEA)
 - TreVeyon Henderson (RB, NE)
-- Xavier Restrepo (WR, TEN)
 - Zavion Thomas (WR, CHI)
 
 ### JQuinna10 (Roster 2)
@@ -770,7 +770,7 @@ WAS
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
-- Rhamondre Stevenson (RB, NE)
+- Tyler Allgeier (RB, ARI)
 - Blake Corum (RB, LAR)
 - Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
@@ -810,12 +810,12 @@ WAS
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
 - Pat Bryant (WR, DEN)
+- Rhamondre Stevenson (RB, NE)
 - Romeo Doubs (WR, NE)
 - Tank Bigsby (RB, PHI)
 - Tommy DeVito (QB, NE)
 - Travis Etienne Jr. (RB, NO)
 - Trevor Lawrence (QB, JAX)
-- Tyler Allgeier (RB, ARI)
 
 ### WOODYWOOD1978 (Roster 3)
 
@@ -829,7 +829,7 @@ WAS
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
 - Quentin Johnston (WR, LAC)
-- Dominic Zvada (K, NYG)
+- Matt Gay (K, LV)
 - Washington Commanders (DEF, WAS)
 - Sonny Styles (LB, WAS)
 - Andrew Van Ginkel (LB, MIN)
@@ -1044,7 +1044,7 @@ WAS
 - Ka'imi Fairbairn (K, HOU)
 - Green Bay Packers (DEF, GB)
 - Anthony Hill Jr. (LB, TEN)
-- David Bailey (LB, NYJ)
+- Payton Wilson (LB, PIT)
 - Evan Williams (DB, GB)
 - Quentin Lake (DB, LAR)
 
@@ -1065,6 +1065,7 @@ WAS
 **Bench depth:**
 - Bryce Lance (WR, NO)
 - Cincinnati Bengals (DEF, CIN)
+- David Bailey (LB, NYJ)
 - De'Von Achane (RB, MIA)
 - Denver Broncos (DEF, DEN)
 - Drew Allar (QB, PIT)
@@ -1078,7 +1079,6 @@ WAS
 - Mason Taylor (TE, NYJ)
 - Matt Hibner (TE, BAL)
 - Max Klare (TE, LAR)
-- Payton Wilson (LB, PIT)
 - Pittsburgh Steelers (DEF, PIT)
 - Rashid Shaheed (WR, SEA)
 - Sam Darnold (QB, SEA)
