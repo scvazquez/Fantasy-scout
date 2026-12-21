@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-20 12:46 PM UTC (auto sync)
+Last synced: 2026-12-21 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -279,6 +279,7 @@ Last synced: 2026-12-20 12:46 PM UTC (auto sync)
 4147
 4199
 4217
+4413
 4454
 4663
 4718
@@ -318,7 +319,6 @@ Last synced: 2026-12-20 12:46 PM UTC (auto sync)
 6083
 6130
 6141
-6183
 6217
 6650
 6770
@@ -429,7 +429,6 @@ Last synced: 2026-12-20 12:46 PM UTC (auto sync)
 9506
 9508
 9509
-9511
 9753
 9754
 9756
@@ -489,6 +488,7 @@ Last synced: 2026-12-20 12:46 PM UTC (auto sync)
 11643
 11646
 11647
+11648
 11655
 11678
 11682
@@ -832,7 +832,7 @@ WAS
 - Matt Gay (K, LV)
 - Washington Commanders (DEF, WAS)
 - Sonny Styles (LB, WAS)
-- Andrew Van Ginkel (LB, MIN)
+- Eric Wilson (LB, MIN)
 - Jaquan Brisker (DB, PIT)
 - Cole Bishop (DB, BUF)
 
@@ -929,7 +929,7 @@ WAS
 - Chuba Hubbard (RB, CAR)
 - Jonah Coleman (RB, DEN)
 - Jaxon Smith-Njigba (WR, SEA)
-- Rashee Rice (WR, KC)
+- Parker Washington (WR, JAX)
 - Cade Otton (TE, TB)
 - Omarion Hampton (RB, LAC)
 - Jalen Coker (WR, CAR)
@@ -941,18 +941,19 @@ WAS
 - Tykee Smith (DB, TB)
 - Cooper DeJean (DB, PHI)
 
-**QB Room (7 QBs):**
+**QB Room (8 QBs):**
 - Anthony Richardson Sr. (IND)
 - Dak Prescott (DAL)
 - Jacoby Brissett (BAL)
 - Jalon Daniels (TB)
+- Kedon Slovis (ARI)
 - Lamar Jackson (BAL)
 - Taylen Green (CLE)
 - Ty Simpson (LAR)
 
 **Positional Surplus (3+ players at same position):**
-- QB (7): Anthony Richardson Sr., Dak Prescott, Jacoby Brissett, Jalon Daniels, Lamar Jackson, Taylen Green, Ty Simpson
-- RB (9): Brian Robinson Jr., Chuba Hubbard, Derrick Henry, Javonte Williams, Jonah Coleman, Jonathon Brooks, Kaelon Black, Keaton Mitchell, Omarion Hampton
+- QB (8): Anthony Richardson Sr., Dak Prescott, Jacoby Brissett, Jalon Daniels, Kedon Slovis, Lamar Jackson, Taylen Green, Ty Simpson
+- RB (8): Brian Robinson Jr., Chuba Hubbard, Derrick Henry, Javonte Williams, Jonah Coleman, Jonathon Brooks, Kaelon Black, Omarion Hampton
 - TE (5): Cade Otton, Chig Okonkwo, Dalton Schultz, Michael Mayer, Terrance Ferguson
 - WR (8): Alec Pierce, Elijah Sarratt, Jalen Coker, Jaxon Smith-Njigba, Makai Lemon, Parker Washington, Rashee Rice, Wan'Dale Robinson
 
@@ -969,11 +970,11 @@ WAS
 - Jonathon Brooks (RB, CAR)
 - Kaelon Black (RB, SF)
 - Kansas City Chiefs (DEF, KC)
-- Keaton Mitchell (RB, LAC)
+- Kedon Slovis (QB, ARI)
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
-- Parker Washington (WR, JAX)
+- Rashee Rice (WR, KC)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
@@ -1249,10 +1250,10 @@ WAS
 - Brock Purdy (QB, SF)
 - Samaje Perine (RB, CIN)
 - Dylan Sampson (RB, CLE)
+- Zay Flowers (WR, BAL)
 - Jakobi Meyers (WR, JAX)
-- Emeka Egbuka (WR, TB)
 - Isaiah Likely (TE, NYG)
-- Chimere Dike (WR, TEN)
+- Emeka Egbuka (WR, TB)
 - Cooper Kupp (WR, SEA)
 - Dalton Kincaid (TE, BUF)
 - Brandon Aubrey (K, DAL)
@@ -1277,6 +1278,7 @@ WAS
 **Bench depth:**
 - Adam Randall (RB, BAL)
 - Austin Ekeler (RB, WAS)
+- Chimere Dike (WR, TEN)
 - Darnell Mooney (WR, NYG)
 - De'Zhaun Stribling (WR, SF)
 - Eli Heidenreich (RB, PIT)
@@ -1292,6 +1294,5 @@ WAS
 - Rachaad White (RB, WAS)
 - Roman Wilson (WR, PIT)
 - Xavier Hutchinson (WR, HOU)
-- Zay Flowers (WR, BAL)
 
 <!-- END_AUTO_GENERATED -->
