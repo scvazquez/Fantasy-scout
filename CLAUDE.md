@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-22 12:46 PM UTC (auto sync)
+Last synced: 2026-12-23 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -339,6 +339,7 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 6911
 6949
 7002
+7016
 7021
 7042
 7049
@@ -425,7 +426,6 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 9500
 9501
 9502
-9504
 9506
 9508
 9509
@@ -454,6 +454,7 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 11427
 11435
 11533
+11539
 11557
 11559
 11560
@@ -472,7 +473,6 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 11589
 11603
 11604
-11608
 11610
 11618
 11620
@@ -488,7 +488,6 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 11643
 11646
 11647
-11648
 11655
 11678
 11682
@@ -532,6 +531,7 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 12507
 12508
 12509
+12511
 12512
 12514
 12517
@@ -561,7 +561,6 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 12646
 12718
 12773
-12787
 13150
 13264
 13268
@@ -628,13 +627,11 @@ Last synced: 2026-12-22 12:46 PM UTC (auto sync)
 13421
 13423
 13424
-13425
 13453
 13533
 13602
 13670
 13726
-13968
 ARI
 BAL
 BUF
@@ -647,9 +644,12 @@ GB
 HOU
 JAX
 KC
+LAC
 LAR
+LV
 MIN
 NE
+NO
 NYJ
 PHI
 PIT
@@ -713,7 +713,7 @@ WAS
 **Starters:**
 - Joe Burrow (QB, CIN)
 - Jahmyr Gibbs (RB, DET)
-- Raheim Sanders (RB, CLE)
+- Bucky Irving (RB, TB)
 - DJ Moore (WR, BUF)
 - DeVonta Smith (WR, PHI)
 - George Kittle (TE, SF)
@@ -721,9 +721,10 @@ WAS
 - Ollie Gordon II (RB, MIA)
 - Xavier Restrepo (WR, TEN)
 - Cairo Santos (K, CHI)
-- Los Angeles Rams (DEF, LAR)
+- New York Jets (DEF, NYJ)
 - Devin Lloyd (LB, CAR)
 - Dre Greenlaw (LB, SF)
+- Jeremy Chinn (DB, LV)
 - Dillon Thieneman (DB, CHI)
 
 **QB Room (3 QBs):**
@@ -733,14 +734,13 @@ WAS
 
 **Positional Surplus (3+ players at same position):**
 - QB (3): Joe Burrow, Jordan Love, Shedeur Sanders
-- RB (8): Bucky Irving, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Josh Williams, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
+- RB (7): Bucky Irving, J'Mari Taylor, Jahmyr Gibbs, Jaydon Blue, Ollie Gordon II, Raheim Sanders, TreVeyon Henderson
 - TE (3): AJ Barner, George Kittle, Jake Tonges
 - WR (16): Barion Brown, Chris Brazzell II, DJ Moore, DeVonta Smith, Isaac TeSlaa, Jalen Brooks, Jayden Reed, Malik Benson, Michael Wilson, Puka Nacua, Savion Williams, Skyler Bell, Ted Hurst III, Tory Horton, Xavier Restrepo, Zavion Thomas
 
 **Bench depth:**
 - AJ Barner (TE, SEA)
 - Barion Brown (WR, NO)
-- Bucky Irving (RB, TB)
 - Chris Brazzell II (WR, CAR)
 - Isaac TeSlaa (WR, DET)
 - J'Mari Taylor (RB, JAX)
@@ -749,11 +749,11 @@ WAS
 - Jayden Reed (WR, GB)
 - Jaydon Blue (RB, NO)
 - Jordan Love (QB, GB)
-- Josh Williams (RB, TB)
+- Los Angeles Rams (DEF, LAR)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
-- New York Jets (DEF, NYJ)
 - Puka Nacua (WR, LAR)
+- Raheim Sanders (RB, CLE)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
 - Skyler Bell (WR, BUF)
@@ -828,9 +828,9 @@ WAS
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Quentin Johnston (WR, LAC)
+- Woody Marks (RB, HOU)
 - Matt Gay (K, LV)
-- Washington Commanders (DEF, WAS)
+- Los Angeles Chargers (DEF, LAC)
 - Sonny Styles (LB, WAS)
 - Eric Wilson (LB, MIN)
 - Jaquan Brisker (DB, PIT)
@@ -842,10 +842,11 @@ WAS
 - Michael Penix Jr. (ATL)
 
 **Positional Surplus (3+ players at same position):**
+- DEF (3): Las Vegas Raiders, Los Angeles Chargers, Washington Commanders
 - QB (3): Jared Goff, Jaxson Dart, Michael Penix Jr.
 - RB (7): Bhayshul Tuten, Dare Ogunbowale, Jadarian Price, James Cook III, Kyle Monangai, Tyjae Spears, Woody Marks
 - TE (3): Brock Bowers, Evan Engram, Travis Kelce
-- WR (15): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Isaiah Williams, Ja'Kobi Lane, Kayshon Boutte, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
+- WR (13): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Ja'Kobi Lane, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
 - Antonio Williams (WR, WAS)
@@ -856,17 +857,17 @@ WAS
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
 - Evan Engram (TE, DEN)
-- Isaiah Williams (WR, NYJ)
 - Ja'Kobi Lane (WR, BAL)
 - Jadarian Price (RB, SEA)
 - Jaxson Dart (QB, NYG)
-- Kayshon Boutte (WR, HOU)
 - Kyle Monangai (RB, CHI)
+- Las Vegas Raiders (DEF, LV)
 - Michael Penix Jr. (QB, ATL)
+- Quentin Johnston (WR, LAC)
 - Ricky Pearsall (WR, SF)
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
-- Woody Marks (RB, HOU)
+- Washington Commanders (DEF, WAS)
 
 ### Bombas (Roster 4)
 
@@ -925,60 +926,60 @@ WAS
 ### Larz1111 (Roster 5)
 
 **Starters:**
-- Anthony Richardson Sr. (QB, IND)
+- Dak Prescott (QB, DAL)
 - Chuba Hubbard (RB, CAR)
 - Jonah Coleman (RB, DEN)
 - Jaxon Smith-Njigba (WR, SEA)
 - Parker Washington (WR, JAX)
 - Cade Otton (TE, TB)
+- Javonte Williams (RB, DAL)
 - Omarion Hampton (RB, LAC)
-- Jalen Coker (WR, CAR)
 - Derrick Henry (RB, BAL)
-- Drew Stevens (K, WAS)
 - Jacksonville Jaguars (DEF, JAX)
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
 - Tykee Smith (DB, TB)
 - Cooper DeJean (DB, PHI)
 
-**QB Room (8 QBs):**
+**QB Room (7 QBs):**
 - Anthony Richardson Sr. (IND)
 - Dak Prescott (DAL)
 - Jacoby Brissett (BAL)
-- Jalon Daniels (TB)
-- Kedon Slovis (ARI)
 - Lamar Jackson (BAL)
 - Taylen Green (CLE)
 - Ty Simpson (LAR)
+- Will Howard (PIT)
 
 **Positional Surplus (3+ players at same position):**
-- QB (8): Anthony Richardson Sr., Dak Prescott, Jacoby Brissett, Jalon Daniels, Kedon Slovis, Lamar Jackson, Taylen Green, Ty Simpson
+- DEF (3): Jacksonville Jaguars, Kansas City Chiefs, New Orleans Saints
+- QB (7): Anthony Richardson Sr., Dak Prescott, Jacoby Brissett, Lamar Jackson, Taylen Green, Ty Simpson, Will Howard
 - RB (8): Brian Robinson Jr., Chuba Hubbard, Derrick Henry, Javonte Williams, Jonah Coleman, Jonathon Brooks, Kaelon Black, Omarion Hampton
 - TE (5): Cade Otton, Chig Okonkwo, Dalton Schultz, Michael Mayer, Terrance Ferguson
 - WR (8): Alec Pierce, Elijah Sarratt, Jalen Coker, Jaxon Smith-Njigba, Makai Lemon, Parker Washington, Rashee Rice, Wan'Dale Robinson
 
 **Bench depth:**
 - Alec Pierce (WR, IND)
+- Anthony Richardson Sr. (QB, IND)
 - Brian Robinson Jr. (RB, ATL)
 - Chig Okonkwo (TE, WAS)
-- Dak Prescott (QB, DAL)
 - Dalton Schultz (TE, HOU)
 - Elijah Sarratt (WR, BAL)
 - Jacoby Brissett (QB, BAL)
-- Jalon Daniels (QB, TB)
-- Javonte Williams (RB, DAL)
+- Jake Bates (K, DET)
+- Jalen Coker (WR, CAR)
 - Jonathon Brooks (RB, CAR)
 - Kaelon Black (RB, SF)
 - Kansas City Chiefs (DEF, KC)
-- Kedon Slovis (QB, ARI)
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
+- New Orleans Saints (DEF, NO)
 - Rashee Rice (WR, KC)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
 - Wan'Dale Robinson (WR, TEN)
+- Will Howard (QB, PIT)
 
 ### SnaggyNoDiploma (Roster 6)
 
