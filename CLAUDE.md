@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-24 12:46 PM UTC (auto sync)
+Last synced: 2026-12-25 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -666,24 +666,23 @@ WAS
 | Slot | Player | Pos | Team | Age |
 |------|--------|-----|------|-----|
 | QB | Jayden Daniels | QB | WAS | 26 |
-| RB | Saquon Barkley | RB | PHI | 29 |
 | RB | Rico Dowdle | RB | PIT | 28 |
-| WR | Jordan Addison | WR | MIN | 24 |
+| RB | Alvin Kamara | RB | NO | 31 |
 | WR | Marvin Harrison Jr. | WR | HOU | 24 |
+| WR | Jordan Addison | WR | MIN | 24 |
 | TE | Kyle Pitts Sr. | TE | ATL | 26 |
-| FLEX | Mark Andrews | TE | BAL | 31 |
 | FLEX | Ladd McConkey | WR | LAC | 25 |
-| FLEX | LeQuint Allen Jr. | RB | JAX | 22 |
-| K | Tyler Bass | K | BUF | 29 |
+| FLEX | Tre' Harris | WR | LAC | 24 |
+| FLEX | Mark Andrews | TE | BAL | 31 |
+| K | Will Reichard | K | MIN | 25 |
 | DEF | Detroit Lions | DEF | DET | ? |
-| LB | Will Anderson Jr. | DL | HOU | 25 |
 | LB | Quay Walker | LB | LV | 26 |
+| LB | Will Anderson Jr. | DL | HOU | 25 |
 | DB | Kyle Hamilton | DB | BAL | 25 |
 | DB | Xavier McKinney | DB | GB | 28 |
 
 ### Bench
 
-- Alvin Kamara (RB, NO, Age 31, 9 yr exp)
 - Christian Izien (DB, DET, Age 26, 3 yr exp)
 - Darren Waller (TE, CAR, Age 34, 11 yr exp)
 - David Montgomery (RB, HOU, Age 29, 7 yr exp)
@@ -693,12 +692,13 @@ WAS
 - Jaylin Noel (WR, HOU, Age 24, 1 yr exp)
 - Kendrick Bourne (WR, ARI, Age 31, 9 yr exp)
 - Kyle McCord (QB, MIA, Age 24, 1 yr exp)
+- LeQuint Allen Jr. (RB, JAX, Age 22, 1 yr exp)
 - Malik Davis (RB, DAL, Age 28, 4 yr exp)
 - Matthew Stafford (QB, LAR, Age 38, 17 yr exp)
+- Saquon Barkley (RB, PHI, Age 29, 8 yr exp)
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
-- Tre' Harris (WR, LAC, Age 24, 1 yr exp)
-- Will Reichard (K, MIN, Age 25, 2 yr exp)
+- Tyler Bass (K, BUF, Age 29, 6 yr exp)
 - Zack Baun (LB, PHI, Age 29, 6 yr exp)
 
 ### Taxi Squad
@@ -828,7 +828,7 @@ WAS
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Woody Marks (RB, HOU)
+- Antonio Williams (WR, WAS)
 - Matt Gay (K, LV)
 - Los Angeles Chargers (DEF, LAC)
 - Sonny Styles (LB, WAS)
@@ -849,7 +849,6 @@ WAS
 - WR (13): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Ja'Kobi Lane, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
-- Antonio Williams (WR, WAS)
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
 - Dare Ogunbowale (RB, FA)
@@ -868,6 +867,7 @@ WAS
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
 - Washington Commanders (DEF, WAS)
+- Woody Marks (RB, HOU)
 
 ### Bombas (Roster 4)
 
