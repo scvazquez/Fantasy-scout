@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-25 12:45 PM UTC (auto sync)
+Last synced: 2026-12-26 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -274,7 +274,6 @@ Last synced: 2026-12-25 12:45 PM UTC (auto sync)
 4037
 4039
 4046
-4066
 4081
 4147
 4199
@@ -295,6 +294,7 @@ Last synced: 2026-12-25 12:45 PM UTC (auto sync)
 4993
 5001
 5012
+5017
 5022
 5041
 5045
@@ -339,7 +339,6 @@ Last synced: 2026-12-25 12:45 PM UTC (auto sync)
 6911
 6949
 7002
-7016
 7021
 7042
 7049
@@ -367,6 +366,7 @@ Last synced: 2026-12-25 12:45 PM UTC (auto sync)
 8110
 8111
 8112
+8119
 8121
 8122
 8126
@@ -721,10 +721,10 @@ WAS
 - Raheim Sanders (RB, CLE)
 - Xavier Restrepo (WR, TEN)
 - Cairo Santos (K, CHI)
-- New York Jets (DEF, NYJ)
+- Los Angeles Rams (DEF, LAR)
 - Devin Lloyd (LB, CAR)
 - Dre Greenlaw (LB, SF)
-- Jeremy Chinn (DB, LV)
+- Jessie Bates III (DB, JAX)
 - Dillon Thieneman (DB, CHI)
 
 **QB Room (3 QBs):**
@@ -750,9 +750,9 @@ WAS
 - Jayden Reed (WR, GB)
 - Jaydon Blue (RB, NO)
 - Jordan Love (QB, GB)
-- Los Angeles Rams (DEF, LAR)
 - Malik Benson (WR, LV)
 - Michael Wilson (WR, ARI)
+- New York Jets (DEF, NYJ)
 - Puka Nacua (WR, LAR)
 - Savion Williams (WR, GB)
 - Shedeur Sanders (QB, CLE)
@@ -824,11 +824,11 @@ WAS
 - James Cook III (RB, BUF)
 - Bhayshul Tuten (RB, JAX)
 - Matthew Golden (WR, GB)
-- Carnell Tate (WR, TEN)
+- Antonio Williams (WR, WAS)
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Antonio Williams (WR, WAS)
+- Jahan Dotson (WR, ATL)
 - Matt Gay (K, LV)
 - Los Angeles Chargers (DEF, LAC)
 - Sonny Styles (LB, WAS)
@@ -845,17 +845,16 @@ WAS
 - DEF (3): Las Vegas Raiders, Los Angeles Chargers, Washington Commanders
 - QB (3): Jared Goff, Jaxson Dart, Michael Penix Jr.
 - RB (7): Bhayshul Tuten, Dare Ogunbowale, Jadarian Price, James Cook III, Kyle Monangai, Tyjae Spears, Woody Marks
-- TE (3): Brock Bowers, Evan Engram, Travis Kelce
-- WR (13): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Ja'Kobi Lane, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
+- WR (14): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Ja'Kobi Lane, Jahan Dotson, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
+- Carnell Tate (WR, TEN)
 - Dare Ogunbowale (RB, FA)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
-- Evan Engram (TE, DEN)
 - Ja'Kobi Lane (WR, BAL)
 - Jadarian Price (RB, SEA)
 - Jaxson Dart (QB, NYG)
@@ -1038,10 +1037,10 @@ WAS
 - Jaylen Wright (RB, MIA)
 - Jaylen Warren (RB, PIT)
 - Konata Mumpfield (WR, LAR)
-- Amon-Ra St. Brown (WR, DET)
+- Rashid Shaheed (WR, SEA)
 - Sam Roush (TE, CHI)
 - Khalil Shakir (WR, BUF)
-- Rashid Shaheed (WR, SEA)
+- Mason Taylor (TE, NYJ)
 - Keenan Allen (WR, SF)
 - Ka'imi Fairbairn (K, HOU)
 - Green Bay Packers (DEF, GB)
@@ -1065,6 +1064,7 @@ WAS
 - WR (10): Amon-Ra St. Brown, Bryce Lance, CeeDee Lamb, Drake London, George Pickens, Keenan Allen, Khalil Shakir, Konata Mumpfield, Malik Washington, Rashid Shaheed
 
 **Bench depth:**
+- Amon-Ra St. Brown (WR, DET)
 - Bryce Lance (WR, NO)
 - Caleb Williams (QB, CHI)
 - CeeDee Lamb (WR, DAL)
@@ -1080,7 +1080,6 @@ WAS
 - Jordan Mason (RB, MIN)
 - Kenny Gainwell (RB, TB)
 - Malik Washington (WR, MIA)
-- Mason Taylor (TE, NYJ)
 - Matt Hibner (TE, BAL)
 - Max Klare (TE, LAR)
 - Pittsburgh Steelers (DEF, PIT)
