@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-26 12:45 PM UTC (auto sync)
+Last synced: 2026-12-27 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -1034,7 +1034,7 @@ WAS
 
 **Starters:**
 - Sam Darnold (QB, SEA)
-- Jaylen Wright (RB, MIA)
+- Chase Brown (RB, CIN)
 - Jaylen Warren (RB, PIT)
 - Konata Mumpfield (WR, LAR)
 - Rashid Shaheed (WR, SEA)
@@ -1068,7 +1068,6 @@ WAS
 - Bryce Lance (WR, NO)
 - Caleb Williams (QB, CHI)
 - CeeDee Lamb (WR, DAL)
-- Chase Brown (RB, CIN)
 - Cincinnati Bengals (DEF, CIN)
 - David Bailey (LB, NYJ)
 - De'Von Achane (RB, MIA)
@@ -1077,6 +1076,7 @@ WAS
 - Drew Allar (QB, PIT)
 - George Pickens (WR, DAL)
 - Gunnar Helm (TE, TEN)
+- Jaylen Wright (RB, MIA)
 - Jordan Mason (RB, MIN)
 - Kenny Gainwell (RB, TB)
 - Malik Washington (WR, MIA)
