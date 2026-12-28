@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-27 12:45 PM UTC (auto sync)
+Last synced: 2026-12-28 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -281,7 +281,6 @@ Last synced: 2026-12-27 12:45 PM UTC (auto sync)
 4413
 4454
 4663
-4718
 4866
 4881
 4892
@@ -447,10 +446,10 @@ Last synced: 2026-12-27 12:45 PM UTC (auto sync)
 10880
 10891
 10892
+10905
 10927
 10949
 11034
-11292
 11427
 11435
 11533
@@ -516,7 +515,6 @@ Last synced: 2026-12-27 12:45 PM UTC (auto sync)
 12487
 12489
 12490
-12491
 12492
 12493
 12494
@@ -764,39 +762,39 @@ WAS
 ### JQuinna10 (Roster 2)
 
 **Starters:**
-- Baker Mayfield (QB, TB)
+- Trevor Lawrence (QB, JAX)
 - Kenneth Walker III (RB, KC)
-- Zach Charbonnet (RB, SEA)
+- Rhamondre Stevenson (RB, NE)
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
-- Tyler Allgeier (RB, ARI)
+- Pat Bryant (WR, DEN)
 - Blake Corum (RB, LAR)
 - Luther Burden III (WR, CHI)
 - Cam Little (K, JAX)
-- San Francisco 49ers (DEF, SF)
+- Houston Texans (DEF, HOU)
 - Blake Cashman (LB, MIN)
 - Nakobe Dean (LB, LV)
-- Travis Hunter (DB, JAX)
+- Brian Branch (DB, DET)
 - Marcus Jones (DB, NE)
 
-**QB Room (4 QBs):**
+**QB Room (3 QBs):**
 - Baker Mayfield (TB)
 - Drake Maye (NE)
-- Tommy DeVito (NE)
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
+- DB (3): Brian Branch, Marcus Jones, Travis Hunter
 - DEF (3): Houston Texans, New England Patriots, San Francisco 49ers
 - LB (3): Blake Cashman, Carson Schwesinger, Nakobe Dean
-- QB (4): Baker Mayfield, Drake Maye, Tommy DeVito, Trevor Lawrence
-- RB (12): Blake Corum, Corey Kiner, Emanuel Wilson, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
+- QB (3): Baker Mayfield, Drake Maye, Trevor Lawrence
+- RB (11): Blake Corum, Emanuel Wilson, Emmett Johnson, Jeremiyah Love, Kenneth Walker III, Nicholas Singleton, Rhamondre Stevenson, Tank Bigsby, Travis Etienne Jr., Tyler Allgeier, Zach Charbonnet
 - TE (4): Dallas Goedert, Eli Raridon, Eli Stowers, T.J. Hockenson
 - WR (7): Denzel Boston, Justin Jefferson, Luther Burden III, Mike Evans, Pat Bryant, Romeo Doubs, Tetairoa McMillan
 
 **Bench depth:**
+- Baker Mayfield (QB, TB)
 - Carson Schwesinger (LB, CLE)
-- Corey Kiner (RB, NE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
 - Drake Maye (QB, NE)
@@ -804,18 +802,17 @@ WAS
 - Eli Stowers (TE, PHI)
 - Emanuel Wilson (RB, SEA)
 - Emmett Johnson (RB, KC)
-- Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
 - Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
-- Pat Bryant (WR, DEN)
-- Rhamondre Stevenson (RB, NE)
 - Romeo Doubs (WR, NE)
+- San Francisco 49ers (DEF, SF)
 - Tank Bigsby (RB, PHI)
-- Tommy DeVito (QB, NE)
 - Travis Etienne Jr. (RB, NO)
-- Trevor Lawrence (QB, JAX)
+- Travis Hunter (DB, JAX)
+- Tyler Allgeier (RB, ARI)
+- Zach Charbonnet (RB, SEA)
 
 ### WOODYWOOD1978 (Roster 3)
 
@@ -844,14 +841,13 @@ WAS
 **Positional Surplus (3+ players at same position):**
 - DEF (3): Las Vegas Raiders, Los Angeles Chargers, Washington Commanders
 - QB (3): Jared Goff, Jaxson Dart, Michael Penix Jr.
-- RB (7): Bhayshul Tuten, Dare Ogunbowale, Jadarian Price, James Cook III, Kyle Monangai, Tyjae Spears, Woody Marks
+- RB (6): Bhayshul Tuten, Jadarian Price, James Cook III, Kyle Monangai, Tyjae Spears, Woody Marks
 - WR (14): Antonio Williams, Brian Thomas Jr., Camden Brown, Carnell Tate, Darius Cooper, Devaughn Vele, Dohnte Meyers, Ja'Kobi Lane, Jahan Dotson, Matthew Golden, Quentin Johnston, Ricky Pearsall, Rome Odunze, Treylon Burks
 
 **Bench depth:**
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
 - Carnell Tate (WR, TEN)
-- Dare Ogunbowale (RB, FA)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
