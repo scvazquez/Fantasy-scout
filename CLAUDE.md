@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-28 12:45 PM UTC (auto sync)
+Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -1280,7 +1280,7 @@ WAS
 - Eli Heidenreich (RB, PIT)
 - Isaiah Davis (RB, NYJ)
 - J.J. McCarthy (QB, NYG)
-- Jauan Jennings (WR, FA)
+- Jauan Jennings (WR, WAS)
 - Joe Milton (QB, PHI)
 - Justice Hill (RB, BAL)
 - Kimani Vidal (RB, LAC)
