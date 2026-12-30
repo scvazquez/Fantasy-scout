@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-29 12:46 PM UTC (auto sync)
+Last synced: 2026-12-30 12:46 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -275,6 +275,7 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 4039
 4046
 4081
+4144
 4147
 4199
 4217
@@ -321,7 +322,6 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 6217
 6650
 6770
-6783
 6786
 6788
 6790
@@ -335,9 +335,9 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 6815
 6819
 6904
-6911
 6949
 7002
+7016
 7021
 7042
 7049
@@ -367,7 +367,6 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 8112
 8119
 8121
-8122
 8126
 8130
 8131
@@ -397,6 +396,7 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 8259
 8266
 8267
+8294
 8311
 8323
 8329
@@ -446,7 +446,6 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 10880
 10891
 10892
-10905
 10927
 10949
 11034
@@ -470,6 +469,7 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 11584
 11586
 11589
+11593
 11603
 11604
 11610
@@ -515,6 +515,7 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 12487
 12489
 12490
+12491
 12492
 12493
 12494
@@ -630,7 +631,6 @@ Last synced: 2026-12-29 12:46 PM UTC (auto sync)
 13602
 13670
 13726
-ARI
 BAL
 BUF
 CHI
@@ -654,6 +654,7 @@ PIT
 SEA
 SF
 TB
+TEN
 WAS
 ```
 
@@ -697,7 +698,7 @@ WAS
 - Tahj Brooks (RB, CIN, Age 24, 1 yr exp)
 - Terry McLaurin (WR, WAS, Age 31, 7 yr exp)
 - Tyler Bass (K, BUF, Age 29, 6 yr exp)
-- Zack Baun (LB, PHI, Age 29, 6 yr exp)
+- Zack Baun (LB, PHI, Age 30, 6 yr exp)
 
 ### Taxi Squad
 
@@ -764,18 +765,18 @@ WAS
 **Starters:**
 - Trevor Lawrence (QB, JAX)
 - Kenneth Walker III (RB, KC)
-- Rhamondre Stevenson (RB, NE)
+- Blake Corum (RB, LAR)
 - Justin Jefferson (WR, MIN)
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
 - Pat Bryant (WR, DEN)
-- Blake Corum (RB, LAR)
-- Luther Burden III (WR, CHI)
+- Rhamondre Stevenson (RB, NE)
+- Zach Charbonnet (RB, SEA)
 - Cam Little (K, JAX)
-- Houston Texans (DEF, HOU)
+- San Francisco 49ers (DEF, SF)
 - Blake Cashman (LB, MIN)
 - Nakobe Dean (LB, LV)
-- Brian Branch (DB, DET)
+- Travis Hunter (DB, JAX)
 - Marcus Jones (DB, NE)
 
 **QB Room (3 QBs):**
@@ -784,7 +785,7 @@ WAS
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DB (3): Brian Branch, Marcus Jones, Travis Hunter
+- DB (3): Bryan Cook, Marcus Jones, Travis Hunter
 - DEF (3): Houston Texans, New England Patriots, San Francisco 49ers
 - LB (3): Blake Cashman, Carson Schwesinger, Nakobe Dean
 - QB (3): Baker Mayfield, Drake Maye, Trevor Lawrence
@@ -794,6 +795,7 @@ WAS
 
 **Bench depth:**
 - Baker Mayfield (QB, TB)
+- Bryan Cook (DB, CIN)
 - Carson Schwesinger (LB, CLE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -802,17 +804,16 @@ WAS
 - Eli Stowers (TE, PHI)
 - Emanuel Wilson (RB, SEA)
 - Emmett Johnson (RB, KC)
+- Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
+- Luther Burden III (WR, CHI)
 - Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
 - Romeo Doubs (WR, NE)
-- San Francisco 49ers (DEF, SF)
 - Tank Bigsby (RB, PHI)
 - Travis Etienne Jr. (RB, NO)
-- Travis Hunter (DB, JAX)
 - Tyler Allgeier (RB, ARI)
-- Zach Charbonnet (RB, SEA)
 
 ### WOODYWOOD1978 (Roster 3)
 
@@ -825,9 +826,9 @@ WAS
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Jahan Dotson (WR, ATL)
+- Carnell Tate (WR, TEN)
 - Matt Gay (K, LV)
-- Los Angeles Chargers (DEF, LAC)
+- Las Vegas Raiders (DEF, LV)
 - Sonny Styles (LB, WAS)
 - Eric Wilson (LB, MIN)
 - Jaquan Brisker (DB, PIT)
@@ -847,15 +848,15 @@ WAS
 **Bench depth:**
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
-- Carnell Tate (WR, TEN)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
 - Ja'Kobi Lane (WR, BAL)
 - Jadarian Price (RB, SEA)
+- Jahan Dotson (WR, ATL)
 - Jaxson Dart (QB, NYG)
 - Kyle Monangai (RB, CHI)
-- Las Vegas Raiders (DEF, LV)
+- Los Angeles Chargers (DEF, LAC)
 - Michael Penix Jr. (QB, ATL)
 - Quentin Johnston (WR, LAC)
 - Ricky Pearsall (WR, SF)
@@ -1095,10 +1096,10 @@ WAS
 - Quinshon Judkins (RB, CLE)
 - Aaron Jones Sr. (RB, MIN)
 - Cameron Dicker (K, LAC)
-- Chicago Bears (DEF, CHI)
+- Tennessee Titans (DEF, TEN)
 - Frankie Luvu (LB, WAS)
 - Barrett Carter (LB, CIN)
-- Brandon Jones (DB, DEN)
+- Jeremy Chinn (DB, LV)
 - Amani Hooker (DB, BUF)
 
 **QB Room (5 QBs):**
@@ -1110,42 +1111,42 @@ WAS
 
 **Positional Surplus (3+ players at same position):**
 - QB (5): Bo Nix, C.J. Stroud, Daniel Jones, Kirk Cousins, Patrick Mahomes
-- RB (8): Aaron Jones Sr., Breece Hall, Isiah Pacheco, Kyren Williams, Mike Washington Jr., Quinshon Judkins, Tony Pollard, Zonovan Knight
-- TE (5): Brenton Strange, Harold Fannin Jr., Jake Ferguson, Pat Freiermuth, Sam LaPorta
-- WR (8): Chris Olave, Deebo Samuel Sr., Elic Ayomanor, Garrett Wilson, Jerry Jeudy, Tank Dell, Xavier Worthy, Zachariah Branch
+- RB (8): Aaron Jones Sr., Breece Hall, Corey Kiner, Isiah Pacheco, Kyren Williams, Mike Washington Jr., Quinshon Judkins, Tony Pollard
+- TE (6): Brenton Strange, Brevyn Spann-Ford, Harold Fannin Jr., Jake Ferguson, Pat Freiermuth, Sam LaPorta
+- WR (7): Chris Olave, Deebo Samuel Sr., Elic Ayomanor, Garrett Wilson, Tank Dell, Xavier Worthy, Zachariah Branch
 
 **Bench depth:**
-- Arizona Cardinals (DEF, ARI)
 - Bo Nix (QB, DEN)
 - Brenton Strange (TE, JAX)
+- Brevyn Spann-Ford (TE, DAL)
 - C.J. Stroud (QB, HOU)
+- Chicago Bears (DEF, CHI)
+- Corey Kiner (RB, NE)
 - Daniel Jones (QB, ATL)
 - Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
 - Harold Fannin Jr. (TE, CLE)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
-- Jerry Jeudy (WR, CLE)
 - Kirk Cousins (QB, MIN)
 - Mike Washington Jr. (RB, LV)
 - Pat Freiermuth (TE, PIT)
 - Tank Dell (WR, HOU)
 - Xavier Worthy (WR, KC)
 - Zachariah Branch (WR, ATL)
-- Zonovan Knight (RB, ARI)
 
 ### Jdunn502 (Roster 10)
 
 **Starters:**
-- Cam Ward (QB, TEN)
+- Cade Klubnik (QB, NYJ)
 - Cam Skattebo (RB, NYG)
 - Ashton Jeanty (RB, LV)
 - Ja'Marr Chase (WR, CIN)
 - Malik Nabers (WR, NYG)
-- Tommy Tremble (TE, CAR)
+- Colston Loveland (TE, CHI)
 - Christian Watson (WR, GB)
 - Caleb Douglas (WR, MIA)
-- Jordyn Tyson (WR, NO)
+- Audric Estime (RB, NO)
 - Jason Sanders (K, NYJ)
 - Tampa Bay Buccaneers (DEF, TB)
 - Josiah Trotter (LB, TB)
@@ -1164,27 +1165,28 @@ WAS
 **Positional Surplus (3+ players at same position):**
 - QB (6): Bryce Young, Cade Klubnik, Cam Ward, Cole Payton, Geno Smith, Kyler Murray
 - RB (8): Ashton Jeanty, Audric Estime, Cam Skattebo, Chris Rodriguez Jr., Devin Singletary, Ray Davis, Seth McGowan, Tyrone Tracy Jr.
-- TE (4): Colston Loveland, Oscar Delp, Tommy Tremble, Tucker Kraft
+- TE (5): Colston Loveland, Jonnu Smith, Oscar Delp, Tommy Tremble, Tucker Kraft
 - WR (9): Anthony Gould, Caleb Douglas, Chris Bell, Christian Watson, Harrison Wallace III, Ja'Marr Chase, Jalen McMillan, Jordyn Tyson, Malik Nabers
 
 **Bench depth:**
 - Anthony Gould (WR, IND)
-- Audric Estime (RB, NO)
 - Bryce Young (QB, CAR)
-- Cade Klubnik (QB, NYJ)
+- Cam Ward (QB, TEN)
 - Chris Bell (WR, MIA)
 - Chris Rodriguez Jr. (RB, JAX)
 - Cole Payton (QB, PHI)
-- Colston Loveland (TE, CHI)
 - Devin Singletary (RB, NYG)
 - Geno Smith (QB, NYJ)
 - Harrison Wallace III (WR, ARI)
 - Jalen McMillan (WR, TB)
+- Jonnu Smith (TE, GB)
+- Jordyn Tyson (WR, NO)
 - Kyler Murray (QB, MIN)
 - Oscar Delp (TE, NO)
 - Ray Davis (RB, BUF)
 - Seth McGowan (RB, IND)
 - Spencer Shrader (K, IND)
+- Tommy Tremble (TE, CAR)
 - Tucker Kraft (TE, GB)
 - Tyrone Tracy Jr. (RB, NYG)
 
