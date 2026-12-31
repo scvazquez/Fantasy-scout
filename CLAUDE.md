@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-30 12:46 PM UTC (auto sync)
+Last synced: 2026-12-31 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -777,7 +777,7 @@ WAS
 - Blake Cashman (LB, MIN)
 - Nakobe Dean (LB, LV)
 - Travis Hunter (DB, JAX)
-- Marcus Jones (DB, NE)
+- Bryan Cook (DB, CIN)
 
 **QB Room (3 QBs):**
 - Baker Mayfield (TB)
@@ -795,7 +795,6 @@ WAS
 
 **Bench depth:**
 - Baker Mayfield (QB, TB)
-- Bryan Cook (DB, CIN)
 - Carson Schwesinger (LB, CLE)
 - Dallas Goedert (TE, PHI)
 - Denzel Boston (WR, CLE)
@@ -807,6 +806,7 @@ WAS
 - Houston Texans (DEF, HOU)
 - Jeremiyah Love (RB, ARI)
 - Luther Burden III (WR, CHI)
+- Marcus Jones (DB, NE)
 - Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
@@ -930,9 +930,9 @@ WAS
 - Cade Otton (TE, TB)
 - Javonte Williams (RB, DAL)
 - Omarion Hampton (RB, LAC)
-- Derrick Henry (RB, BAL)
+- Rashee Rice (WR, KC)
 - Jake Bates (K, DET)
-- New Orleans Saints (DEF, NO)
+- Kansas City Chiefs (DEF, KC)
 - Drue Tranquill (LB, KC)
 - Terrel Bernard (LB, BUF)
 - Tykee Smith (DB, TB)
@@ -960,17 +960,17 @@ WAS
 - Brian Robinson Jr. (RB, ATL)
 - Chig Okonkwo (TE, WAS)
 - Dalton Schultz (TE, HOU)
+- Derrick Henry (RB, BAL)
 - Elijah Sarratt (WR, BAL)
 - Jacksonville Jaguars (DEF, JAX)
 - Jacoby Brissett (QB, BAL)
 - Jalen Coker (WR, CAR)
 - Jonathon Brooks (RB, CAR)
 - Kaelon Black (RB, SF)
-- Kansas City Chiefs (DEF, KC)
 - Lamar Jackson (QB, BAL)
 - Makai Lemon (WR, PHI)
 - Michael Mayer (TE, LV)
-- Rashee Rice (WR, KC)
+- New Orleans Saints (DEF, NO)
 - Taylen Green (QB, CLE)
 - Terrance Ferguson (TE, LAR)
 - Ty Simpson (QB, LAR)
