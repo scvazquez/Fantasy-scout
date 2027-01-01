@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2026-12-31 12:45 PM UTC (auto sync)
+Last synced: 2027-01-01 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -396,13 +396,13 @@ Last synced: 2026-12-31 12:45 PM UTC (auto sync)
 8259
 8266
 8267
-8294
 8311
 8323
 8329
 8330
 8339
 8359
+8392
 8395
 8408
 8676
@@ -777,7 +777,7 @@ WAS
 - Blake Cashman (LB, MIN)
 - Nakobe Dean (LB, LV)
 - Travis Hunter (DB, JAX)
-- Bryan Cook (DB, CIN)
+- Nick Cross (DB, WAS)
 
 **QB Room (3 QBs):**
 - Baker Mayfield (TB)
@@ -785,7 +785,7 @@ WAS
 - Trevor Lawrence (JAX)
 
 **Positional Surplus (3+ players at same position):**
-- DB (3): Bryan Cook, Marcus Jones, Travis Hunter
+- DB (3): Marcus Jones, Nick Cross, Travis Hunter
 - DEF (3): Houston Texans, New England Patriots, San Francisco 49ers
 - LB (3): Blake Cashman, Carson Schwesinger, Nakobe Dean
 - QB (3): Baker Mayfield, Drake Maye, Trevor Lawrence
@@ -1088,13 +1088,13 @@ WAS
 **Starters:**
 - Patrick Mahomes (QB, KC)
 - Tony Pollard (RB, TEN)
-- Kyren Williams (RB, LAR)
+- Aaron Jones Sr. (RB, MIN)
 - Chris Olave (WR, NO)
 - Garrett Wilson (WR, NYJ)
-- Sam LaPorta (TE, DET)
+- Harold Fannin Jr. (TE, CLE)
 - Breece Hall (RB, NYJ)
 - Quinshon Judkins (RB, CLE)
-- Aaron Jones Sr. (RB, MIN)
+- Kyren Williams (RB, LAR)
 - Cameron Dicker (K, LAC)
 - Tennessee Titans (DEF, TEN)
 - Frankie Luvu (LB, WAS)
@@ -1125,12 +1125,12 @@ WAS
 - Daniel Jones (QB, ATL)
 - Deebo Samuel Sr. (WR, SF)
 - Elic Ayomanor (WR, TEN)
-- Harold Fannin Jr. (TE, CLE)
 - Isiah Pacheco (RB, DET)
 - Jake Ferguson (TE, DAL)
 - Kirk Cousins (QB, MIN)
 - Mike Washington Jr. (RB, LV)
 - Pat Freiermuth (TE, PIT)
+- Sam LaPorta (TE, DET)
 - Tank Dell (WR, HOU)
 - Xavier Worthy (WR, KC)
 - Zachariah Branch (WR, ATL)
@@ -1138,7 +1138,7 @@ WAS
 ### Jdunn502 (Roster 10)
 
 **Starters:**
-- Cade Klubnik (QB, NYJ)
+- Bryce Young (QB, CAR)
 - Cam Skattebo (RB, NYG)
 - Ashton Jeanty (RB, LV)
 - Ja'Marr Chase (WR, CIN)
@@ -1170,7 +1170,7 @@ WAS
 
 **Bench depth:**
 - Anthony Gould (WR, IND)
-- Bryce Young (QB, CAR)
+- Cade Klubnik (QB, NYJ)
 - Cam Ward (QB, TEN)
 - Chris Bell (WR, MIA)
 - Chris Rodriguez Jr. (RB, JAX)
