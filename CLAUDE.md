@@ -234,7 +234,7 @@ replacements mid-season.
 <!-- ============================================================ -->
 <!-- BEGIN_AUTO_GENERATED -->
 ## Roster State
-Last synced: 2027-01-01 12:45 PM UTC (auto sync)
+Last synced: 2027-01-02 12:45 PM UTC (auto sync)
 
 ## Ownership Index
 ```
@@ -770,7 +770,7 @@ WAS
 - Tetairoa McMillan (WR, CAR)
 - T.J. Hockenson (TE, MIN)
 - Pat Bryant (WR, DEN)
-- Rhamondre Stevenson (RB, NE)
+- Jeremiyah Love (RB, ARI)
 - Zach Charbonnet (RB, SEA)
 - Cam Little (K, JAX)
 - San Francisco 49ers (DEF, SF)
@@ -804,12 +804,12 @@ WAS
 - Emanuel Wilson (RB, SEA)
 - Emmett Johnson (RB, KC)
 - Houston Texans (DEF, HOU)
-- Jeremiyah Love (RB, ARI)
 - Luther Burden III (WR, CHI)
 - Marcus Jones (DB, NE)
 - Mike Evans (WR, SF)
 - New England Patriots (DEF, NE)
 - Nicholas Singleton (RB, TEN)
+- Rhamondre Stevenson (RB, NE)
 - Romeo Doubs (WR, NE)
 - Tank Bigsby (RB, PHI)
 - Travis Etienne Jr. (RB, NO)
@@ -826,7 +826,7 @@ WAS
 - Travis Kelce (TE, KC)
 - Rome Odunze (WR, CHI)
 - Brock Bowers (TE, LV)
-- Carnell Tate (WR, TEN)
+- Woody Marks (RB, HOU)
 - Matt Gay (K, LV)
 - Las Vegas Raiders (DEF, LV)
 - Sonny Styles (LB, WAS)
@@ -848,6 +848,7 @@ WAS
 **Bench depth:**
 - Brian Thomas Jr. (WR, JAX)
 - Camden Brown (WR, DAL)
+- Carnell Tate (WR, TEN)
 - Darius Cooper (WR, PHI)
 - Devaughn Vele (WR, NO)
 - Dohnte Meyers (WR, CIN)
@@ -863,7 +864,6 @@ WAS
 - Treylon Burks (WR, WAS)
 - Tyjae Spears (RB, TEN)
 - Washington Commanders (DEF, WAS)
-- Woody Marks (RB, HOU)
 
 ### Bombas (Roster 4)
 
